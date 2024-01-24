@@ -1,19 +1,24 @@
 <p align="center">
     <a href="#"><img src="https://raw.githubusercontent.com/Deaadman/ModComponentSDK/release/ModComponent/Assets/TitleCardGitHub.png"></a>
 
-Welcome to the official ModComponent SDK Wiki, your comprehensive resource for harnessing the full potential of our SDK in Unity mod development. Whether you're a seasoned modder or just getting started, this wiki is your go-to destination for understanding and using the ModComponent SDK effectively.
+Welcome to the ModComponent SDK Wiki! This resource hub is dedicated to providing comprehensive guidance and support for using the ModComponent SDK in Unity. Whether you are a beginner or an experienced developer, this wiki offers a range of tutorials, FAQs, and best practices to enhance your modding projects.
 
-## What is the ModComponent SDK?
+## Homepage Overview
 
-The ModComponent SDK is a powerful toolset designed to revolutionize the creation of `.modcomponent` mods within the Unity Editor. It builds upon the robust infrastructure of ModComponent to simplify and enhance your modding experience. With the ModComponent SDK, you can take your mods to the next level, unleashing your creativity and bringing your ideas to life in the Unity ecosystem.
+### Getting Started
+- [**Project Setup Guide**](https://github.com/Deaadman/ModComponentSDK/wiki/Project-Setup-Guide): Step-by-step instructions to set up the ModComponent SDK in your Unity environment. 
+- ~~**First Project Tutorial**: A beginner's guide to creating your first `.modcomponent` mod.~~
 
-## Getting Started
+### Tutorials and Guides
+- ~~**Basic Tutorials**: Learn the basics of mod creation with the SDK.~~
+- ~~**Advanced Techniques**: Explore advanced features and techniques for seasoned modders.~~
+- ~~**Best Practices**: Tips and tricks to optimize your mod development process.~~
 
-- **Installation**: Learn how to install the ModComponent SDK and set up your Unity environment to start modding.
+### Reference Materials
+- ~~**API Documentation**: Detailed documentation of the SDK's API.~~
+- ~~**Example Mod**: Explore an example mod template to understand practical implementations.~~
 
-## Community and Support
-
-Join our growing community of modders, developers, and enthusiasts. You can find support, share your creations, and collaborate with others on mod projects. Don't hesitate to ask questions or provide feedback – we're here to help you succeed.
-
-- [**Discord**](https://discord.gg/2mnXAZfGXQ): Connect with fellow modders on our community discord to discuss ideas, seek assistance, and share your experiences.
-- [**Issues**](https://github.com/Deaadman/ModComponentSDK/issues): Report any bugs or request new features by opening GitHub issues in our repository.
+### Community and Support
+- [**Discord**](https://discord.gg/2mnXAZfGXQ): Engage with the entire TLD Modding community.
+- ~~**FAQ Section**: Answers to commonly asked questions.~~
+- [**Issue Tracker**](https://github.com/Deaadman/ModComponentSDK/issues): Report and track bugs or suggest new features.

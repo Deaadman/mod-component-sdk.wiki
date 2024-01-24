@@ -1,5 +1,3 @@
-# ModComponent SDK Project Setup Guide
-
 This guide is designed to assist you with the setup of the ModComponent SDK in your Unity environment, enabling you to create `.modcomponent` mods efficiently.
 
 ## Preparing Unity Environment

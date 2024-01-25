@@ -1,5 +1,5 @@
 <p align="center">
-    <a href="#"><img src="https://raw.githubusercontent.com/Deaadman/ModComponentSDK/release/ModComponent/Assets/TitleCardGitHub.png"></a>
+    <a href="#"><img src="https://raw.githubusercontent.com/Deaadman/ModComponentSDK/release/ModComponent/Assets/Graphics/GitHub/TitleCardGitHub.png"></a>
 
 Welcome to the ModComponent SDK Wiki! This resource hub is dedicated to providing comprehensive guidance and support for using the ModComponent SDK in Unity. Whether you are a beginner or an experienced developer, this wiki offers a range of tutorials, FAQs, and best practices to enhance your modding projects.
 

@@ -3,7 +3,14 @@ This guide is designed to assist you with the setup of the ModComponent SDK in y
 ## Preparing Unity Environment
 To ensure a smooth setup, begin by preparing your Unity environment as follows:
 
-### Step 1: Setting up Unity
+### Step 1: Installing Git
+You need to ensure Git is installed before launching Unity.
+1. **Git Guide**:
+   - **Download**: Go to [Git download page](https://git-scm.com/downloads) and download the latest release of git.
+   - **Install**: Execute the installer and follow the on-screen instructions.
+   - **Reboot**: After installing, you _must_ reboot your computer in order for Unity to recognise Git's path.
+
+### Step 2: Setting up Unity
 You need to download and install specific versions of Unity and its Hub.
 1. **Unity Hub**:
    - **Download**: Go to [Unity Hub download page](https://unity.com/download) and download the Unity Hub installer.
@@ -11,7 +18,7 @@ You need to download and install specific versions of Unity and its Hub.
 2. **Unity Version**:
    - **Install Unity 2021.3.16f1**: Use this link `unityhub://2021.3.16f1/40eb3a945986` in a new browser tab, which will prompt Unity Hub to install this specific version.
 
-### Step 2: Creating a New Unity Project
+### Step 3: Creating a New Unity Project
 With the correct Unity version installed, proceed to create a new project.
 1. **Initiate Project**:
    - **Access Unity Hub**: Open Unity Hub and click the 'New Project' button.
@@ -20,7 +27,7 @@ With the correct Unity version installed, proceed to create a new project.
 
 ## Installing ModComponent SDK
 
-### Step 3: Package Installation and Configuration
+### Step 4: Package Installation and Configuration
 The ModComponent SDK requires specific packages to function correctly.
 1. **Accessing Package Manager**:
    - Navigate in Unity to "Window" > "Package Manager".

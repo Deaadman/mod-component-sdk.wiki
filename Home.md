@@ -11,10 +11,10 @@ Welcome to the ModComponent SDK Wiki! This resource hub is dedicated to providin
 
 ### Tutorials, Tips and Guides
 - ~~**Basic Tutorials**: Learn the basics of mod creation with the SDK.~~
-- [**Unity Tips**](https://github.com/Deaadman/ModComponentSDK/wiki/Unity-Tips): Useful unity tips which will help beginners navigate the functionality of different components and behaviours.
+- [**Unity Tips**](https://github.com/Deaadman/ModComponentSDK/wiki/Unity-Tips): General purpose tips that will be useful for any unity project.
 
 ### Reference Materials
-- [**API Scripts**](https://github.com/Deaadman/ModComponentSDK/wiki/API-Scripts): Detailed documentation of the SDK's API.
+- [**API**](https://github.com/Deaadman/ModComponentSDK/wiki/API): Detailed documentation of the various components, behaviours and blueprints.
 - [**Example Mod**](https://github.com/Deaadman/ExampleModSDK): Explore an example mod template to understand practical implementations.
 
 ### Community and Support

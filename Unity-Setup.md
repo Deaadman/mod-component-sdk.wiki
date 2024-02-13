@@ -46,7 +46,7 @@ The ModComponent SDK requires specific packages to function correctly.
 
 ## What Next?
 
-### Step 5: Modding Setup & Unity Tips
+### Step 5: Workspace Setup & Unity Tips
 Below are some resources you can refer to for setting up your Unity environment for modding, or tips which may be useful while modding.
-- [**Modding Setup**](https://github.com/Deaadman/ModComponentSDK/wiki/Modding-Setup): A setup guide for creating a `.modcomponent` mod.
+- [**Workspace Setup**](https://github.com/Deaadman/ModComponentSDK/wiki/Workspace-Setup): A guide for configuring your Unity workspace to easily create ModComponents.
 - [**Unity Tips**](https://github.com/Deaadman/ModComponentSDK/wiki/Unity-Tips): Useful unity tips which will help beginners navigate the functionality of different components and behaviours.

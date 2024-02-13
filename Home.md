@@ -7,7 +7,7 @@ Welcome to the ModComponent SDK Wiki! This resource hub is dedicated to providin
 
 ### Getting Started
 - [**Unity Setup**](https://github.com/Deaadman/ModComponentSDK/wiki/Unity-Setup): Step-by-step instructions to set up the ModComponent SDK in your Unity environment.
-- [**Modding Setup**](https://github.com/Deaadman/ModComponentSDK/wiki/Modding-Setup): A setup guide for creating a `.modcomponent` mod.
+- [**Workspace Setup**](https://github.com/Deaadman/ModComponentSDK/wiki/Workspace-Setup): A guide for configuring your Unity workspace to easily create ModComponents.
 
 ### Tutorials, Tips and Guides
 - ~~**Basic Tutorials**: Learn the basics of mod creation with the SDK.~~

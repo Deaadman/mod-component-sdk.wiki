@@ -3,9 +3,9 @@ This guide is designed to assist you with the setup of the ModComponent SDK in y
 ## Preparing Unity Environment
 To ensure a smooth setup, begin by preparing your Unity environment as follows:
 
-### Step 1: Installing Git
-You need to ensure Git is installed before launching Unity.
-1. **Git Guide**:
+### Step 1: Pre-Requisites
+You need to ensure the following below are installed before launching Unity.
+1. **Installing Git**:
    - **Download**: Go to [Git download page](https://git-scm.com/downloads) and download the latest release of git.
    - **Install**: Execute the installer and follow the on-screen instructions.
    - **Reboot**: After installing, you _must_ reboot your computer in order for Unity to recognise Git's path.

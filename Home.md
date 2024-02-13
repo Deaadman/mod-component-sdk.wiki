@@ -14,7 +14,7 @@ Welcome to the ModComponent SDK Wiki! This resource hub is dedicated to providin
 - [**Unity Tips**](https://github.com/Deaadman/ModComponentSDK/wiki/Unity-Tips): Useful unity tips which will help beginners navigate the functionality of different components and behaviours.
 
 ### Reference Materials
-- [**API Documentation**](https://github.com/Deaadman/ModComponentSDK/wiki/API-Documentation): Detailed documentation of the SDK's API.
+- [**API Scripts**](https://github.com/Deaadman/ModComponentSDK/wiki/API-Scripts): Detailed documentation of the SDK's API.
 - [**Example Mod**](https://github.com/Deaadman/ExampleModSDK): Explore an example mod template to understand practical implementations.
 
 ### Community and Support

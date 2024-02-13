@@ -40,7 +40,13 @@ The ModComponent SDK requires specific packages to function correctly.
 4. **Importing SDK Package**:
    - Return to "Window" > "Package Manager", click the plus icon, then 'Add package from git URL'.
    - Input `https://github.com/Deaadman/ModComponentSDK.git` and select 'Add'.
-   - Go to "ModComponent SDK" > "Validate Project" to import all the Data Assets required for making items.
 
 > [!NOTE]
 > Follow these steps carefully to ensure a successful setup of the ModComponent SDK in your Unity environment.
+
+## What Next?
+
+### Step 5: Modding Setup & Unity Tips
+Below are some resources you can refer to for setting up your Unity environment for modding, or tips which may be useful while modding.
+- [**Modding Setup**](https://github.com/Deaadman/ModComponentSDK/wiki/Modding-Setup): A setup guide for creating a `.modcomponent` mod.
+- [**Unity Tips**](https://github.com/Deaadman/ModComponentSDK/wiki/Unity-Tips): Useful unity tips which will help beginners navigate the functionality of different components and behaviours.

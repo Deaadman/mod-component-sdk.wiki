@@ -26,7 +26,7 @@ Behaviours are scripts that can be attached to items to provide additional funct
 
 ## Blueprints
 
-Blueprints are pre-defined templates for creating items that are composed of various components and behaviours.
+Blueprints are scripts that can be attached to items to provide craftable recipes.
 
 ### ModBlueprint
 - **Field 1**: Explanation of Field 1.

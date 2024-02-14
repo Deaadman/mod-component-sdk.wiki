@@ -12,6 +12,74 @@ Components form the foundation of items in the ModComponent SDK. Each component 
 - **Field 1**: Explanation of Field 1.
 - **Field 2**: Explanation of Field 2.
 
+### ModBodyHarvestComponent
+- **Field 1**: Explanation of Field 1.
+- **Field 2**: Explanation of Field 2.
+
+### ModCharcoalComponent
+- **Field 1**: Explanation of Field 1.
+- **Field 2**: Explanation of Field 2.
+
+### ModClothingComponent
+- **Field 1**: Explanation of Field 1.
+- **Field 2**: Explanation of Field 2.
+
+### ModCollectibleComponent
+- **Field 1**: Explanation of Field 1.
+- **Field 2**: Explanation of Field 2.
+
+### ModCookableComponent
+- **Field 1**: Explanation of Field 1.
+- **Field 2**: Explanation of Field 2.
+
+### ModCookingPotComponent
+- **Field 1**: Explanation of Field 1.
+- **Field 2**: Explanation of Field 2.
+
+### ModFirstAidComponent
+- **Field 1**: Explanation of Field 1.
+- **Field 2**: Explanation of Field 2.
+
+### ModFoodComponent
+- **Field 1**: Explanation of Field 1.
+- **Field 2**: Explanation of Field 2.
+
+### ModGenericComponent
+- **Field 1**: Explanation of Field 1.
+- **Field 2**: Explanation of Field 2.
+
+### ModGenericEquippableComponent
+- **Field 1**: Explanation of Field 1.
+- **Field 2**: Explanation of Field 2.
+
+### ModLiquidComponent
+- **Field 1**: Explanation of Field 1.
+- **Field 2**: Explanation of Field 2.
+
+### ModPowderComponent
+- **Field 1**: Explanation of Field 1.
+- **Field 2**: Explanation of Field 2.
+
+### ModPurificationComponent
+- **Field 1**: Explanation of Field 1.
+- **Field 2**: Explanation of Field 2.
+
+### ModRandomItemComponent
+- **Field 1**: Explanation of Field 1.
+- **Field 2**: Explanation of Field 2.
+
+### ModRandomWeightedItemComponent
+- **Field 1**: Explanation of Field 1.
+- **Field 2**: Explanation of Field 2.
+
+### ModResearchComponent
+- **Field 1**: Explanation of Field 1.
+- **Field 2**: Explanation of Field 2.
+
+### ModToolComponent
+- **Field 1**: Explanation of Field 1.
+- **Field 2**: Explanation of Field 2.
+
 ## Behaviours
 
 Behaviours are scripts that can be attached to items to provide additional functionality. They can be combined with most other behaviours and attached to any item.
@@ -21,6 +89,46 @@ Behaviours are scripts that can be attached to items to provide additional funct
 - **Field 2**: Explanation of Field 2.
 
 ### ModBurnableBehaviour
+- **Field 1**: Explanation of Field 1.
+- **Field 2**: Explanation of Field 2.
+
+### ModCarryingCapacityBehaviour
+- **Field 1**: Explanation of Field 1.
+- **Field 2**: Explanation of Field 2.
+
+### ModEvolveBehaviour
+- **Field 1**: Explanation of Field 1.
+- **Field 2**: Explanation of Field 2.
+
+### ModFireStarterBehaviour
+- **Field 1**: Explanation of Field 1.
+- **Field 2**: Explanation of Field 2.
+
+### ModHarvestableBehaviour
+- **Field 1**: Explanation of Field 1.
+- **Field 2**: Explanation of Field 2.
+
+### ModMillableBehaviour
+- **Field 1**: Explanation of Field 1.
+- **Field 2**: Explanation of Field 2.
+
+### ModRepairableBehaviour
+- **Field 1**: Explanation of Field 1.
+- **Field 2**: Explanation of Field 2.
+
+### ModScentBehaviour
+- **Field 1**: Explanation of Field 1.
+- **Field 2**: Explanation of Field 2.
+
+### ModSharpenableBehaviour
+- **Field 1**: Explanation of Field 1.
+- **Field 2**: Explanation of Field 2.
+
+### ModStackableBehaviour
+- **Field 1**: Explanation of Field 1.
+- **Field 2**: Explanation of Field 2.
+
+### ModTinderBehaviour
 - **Field 1**: Explanation of Field 1.
 - **Field 2**: Explanation of Field 2.
 

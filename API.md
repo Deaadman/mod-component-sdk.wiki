@@ -85,12 +85,22 @@ Components form the foundation of items in the ModComponent SDK. Each component 
 Behaviours are scripts that can be attached to items to provide additional functionality. They can be combined with most other behaviours and attached to any item.
 
 ### ModAccelerantBehaviour
-- **Field 1**: Explanation of Field 1.
-- **Field 2**: Explanation of Field 2.
+
+| Property          | Type  | Description |
+| ----------------- | ----- | ----------- |
+| _Destroyed On Use_  | `bool` | This property determines whether the accelerant item is consumed and removed from the player's inventory after a single use. Setting this to `true` means the item will no longer be available once used. |
+| _Duration Offset_  | `float` | This float value adjusts the time it takes to start a fire when using the accelerant. The value is specified in in-game seconds and is not affected by the player's fire-starting skill level. A positive value indicates an increase in the time required (making the process slower), while a negative value decreases the time required (speeding up the process). |
+| _Success Modifier_ | `float` | This property influences the likelihood of successfully starting a fire with the accelerant. The value represents a modification to the base chance of success in percentage points. Positive values enhance the success rate, making it easier to start a fire, whereas negative values decrease the success rate, adding a challenge to fire-starting activities. |
 
 ### ModBurnableBehaviour
-- **Field 1**: Explanation of Field 1.
-- **Field 2**: Explanation of Field 2.
+
+| Property          | Type  | Description |
+| ----------------- | ----- | ----------- |
+| _Burning_  | `int` | Specifies the amount of time, in minutes, that the item extends the burn duration of a fire once added. This allows modders to define how effective different burnable items are at sustaining a fire. |
+| _Burning Before Allowed To Add_  | `float` | This property determines the minimum amount of time a fire must be burning before the item can be added to it. It is measured in minutes and allows for the creation of items that require a fire to be established before they can be used, adding a strategic layer to fire management. |
+| _Success Modifier_ | `float` | Influences the probability of successfully starting a fire when this item is used as part of the process. The value is represented in percentage points, with positive values enhancing the chance of success and negative values reducing it. This allows modders to create items that are either more or less effective at igniting fires. |
+| _Temperature Increase_  | `float` | Indicates the amount of temperature increase provided by the item when added to a fire. This property lets modders specify how much hotter a fire gets, impacting gameplay elements like how quickly objects thaw or how long players can stay warm near the fire. |
+| _Duration Offset_ | `float` | Adjusts the duration required to start a fire, similar to the `DurationOffset` in `ModAccelerantBehaviour`. This value is not influenced by the player's skill level and can either make the fire-starting process quicker or slower, depending on whether the value is negative or positive, respectively. |
 
 ### ModCarryingCapacityBehaviour
 - **Field 1**: Explanation of Field 1.

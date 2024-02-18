@@ -5,80 +5,328 @@ This page provides detailed documentation of the ModComponent SDK's API, designe
 Components form the foundation of items in the ModComponent SDK. Each component is tailored for a specific type of item.
 
 ### ModAmmoComponent
-- **Field 1**: Explanation of Field 1.
-- **Field 2**: Explanation of Field 2.
+
+> [!NOTE]
+> This component inherits all parameters from [ModGenericComponent](https://github.com/Deaadman/ModComponentSDK/wiki/API#modgenericcomponent).
+
+| Property          | Type            | Description |
+|-------------------|-----------------|-------------|
+| _Ammo For Gun Type_  | `AmmoForGunType` | Defines the specific type of firearm that the ammunition can be used with. This ensures compatibility between ammo and guns, allowing for a realistic and immersive gameplay experience where ammunition must match the firearm it's intended for. |
 
 ### ModBedComponent
-- **Field 1**: Explanation of Field 1.
-- **Field 2**: Explanation of Field 2.
+
+> [!NOTE]
+> This component inherits all parameters from [ModGenericComponent](https://github.com/Deaadman/ModComponentSDK/wiki/API#modgenericcomponent).
+
+| Property                      | Type              | Description |
+|-------------------------------|-------------------|-------------|
+| _Condition Gain_     | `float`           | Initial health points restored for the first hour of sleep, setting the base rate for condition recovery. |
+| _Additional Condition Gain_ | `float`   | Health points gained in addition to the base rate from the second hour of sleep onwards, allowing for increased recovery over longer sleep periods. |
+| _Warmth Bonus_        | `float`           | The temperature increase provided by the bed, offering additional protection against cold environments. |
+| _Degrade_            | `float`           | The rate at which the bed's condition deteriorates with each hour of use, reflecting wear and tear. |
+| _Bear Attack Modifier_        | `float`           | Adjusts the likelihood of bear encounters while sleeping, with positive values reducing risk. |
+| _Wolf Attack Modifier_        | `float`           | Adjusts the likelihood of wolf encounters while sleeping, with positive values reducing risk. |
+| _Open Audio_                  | `DataSoundAsset`  | The audio played when the player starts sleeping, enhancing the immersive experience. |
+| _Close Audio_                 | `DataSoundAsset`  | The audio played when the player wakes up, adding to the realism of the sleeping experience. |
+| _Packed Mesh_                 | `GameObject`      | Visual representation for the bed when not in use, allowing for a realistic portrayal of the item being carried or stored. |
+| _Usable Mesh_                 | `GameObject`      | Visual representation for the bed when set up for use, offering visual feedback on the bed's state. |
 
 ### ModBodyHarvestComponent
-- **Field 1**: Explanation of Field 1.
-- **Field 2**: Explanation of Field 2.
+
+> [!NOTE]
+> This component inherits all parameters from [ModGenericComponent](https://github.com/Deaadman/ModComponentSDK/wiki/API#modgenericcomponent).
+
+| Property                    | Type              | Description |
+|-----------------------------|-------------------|-------------|
+| _Can Carry_                 | `bool`            | Indicates whether the carcass can be carried by the player, similar to smaller animal carcasses. |
+| _Harvest Audio_             | `DataSoundAsset`  | The sound effect played during the harvesting process, enhancing the audio feedback to the player. |
+| _Gut Prefab_                | `DataGearAsset`   | The prefab used to represent guts harvested from the carcass. |
+| _Gut Quantity_              | `int`             | Specifies the number of gut units obtained from each harvesting action. |
+| _Gut Weight Unit_    | `float`           | The weight of each individual gut unit before harvesting, measured in kilograms. |
+| _Hide Prefab_               | `DataGearAsset`   | The prefab used to represent hide harvested from the carcass. |
+| _Hide Quantity_             | `int`             | The number of hide units obtained from each harvest. |
+| _Hide Weight Unit_   | `float`           | The weight of each individual hide unit before harvesting, in kilograms. |
+| _Meat Prefab_               | `DataGearAsset`   | The prefab for raw meat obtained during the harvest. |
+| _Meat Available Minimum_     | `float`           | The minimum weight of meat available for harvesting from the carcass, in kilograms. |
+| _Meat Available Maximum_     | `float`           | The maximum weight of meat that can be harvested, providing a range of potential yields. |
 
 ### ModCharcoalComponent
-- **Field 1**: Explanation of Field 1.
-- **Field 2**: Explanation of Field 2.
+
+> [!NOTE]
+> This component inherits all parameters from [ModGenericComponent](https://github.com/Deaadman/ModComponentSDK/wiki/API#modgenericcomponent).
+
+| Property                     | Type              | Description |
+|------------------------------|-------------------|-------------|
+| _Survey Time_        | `float`           | Duration required to complete a survey in-game, measured in minutes. |
+| _Survey Real Time_        | `float`           | Real-world time in seconds required to complete a survey, reflecting the actual waiting time for the player. |
+| _Survey Skill Extended_ | `float`          | Extra in-game hours added to the survey time based on the player's skill level, allowing for skill progression to impact efficiency. |
+| _Survey Loop Audio_          | `DataSoundAsset`  | The audio that plays continuously during the survey process, enhancing the player's immersive experience. |
 
 ### ModClothingComponent
-- **Field 1**: Explanation of Field 1.
-- **Field 2**: Explanation of Field 2.
+
+> [!NOTE]
+> This component inherits all parameters from [ModGenericComponent](https://github.com/Deaadman/ModComponentSDK/wiki/API#modgenericcomponent).
+
+| Property                     | Type              | Description |
+|------------------------------|-------------------|-------------|
+| _Region_                     | `ClothingRegion`  | Defines where the clothing item is worn on the body. |
+| _Minimum Layer_                  | `ClothingLayer`   | The base layer the item can occupy, indicating its position closest to the body. |
+| _Maximum Layer_                  | `ClothingLayer`   | The furthest layer from the body the item can occupy, showing its versatility in layering. |
+| _Movement Sound_             | `ClothingMovementSound` | Sound produced by the clothing during movement, contributing to the game's audio realism. |
+| _Footwear_                   | `FootwearType`    | Specifies if the item is footwear and its type, impacting movement and protection. |
+| _Decay Worn Outside_ | `float`           | Time it takes for the item to decay completely when worn outdoors, in days. |
+| _Decay Worn Inside_  | `float`           | Time it takes for the item to decay completely when worn indoors, in days. |
+| _Warmth_                     | `float`           | Warmth provided by the item when dry, enhancing survival in cold conditions. |
+| _Warmth When Wet_            | `float`           | Warmth retained by the item when wet, crucial for survival mechanics. |
+| _Windproof_                  | `float`           | Wind protection offered by the item, important for resisting cold winds. |
+| _Waterproofness_             | `float`           | Level of water resistance, affecting how the item performs in wet conditions. |
+| _Toughness_                  | `float`           | Protection against damage, measured as a percentage reduction in received damage. |
+| _Sprint Bar Reduction_       | `float`           | Impact on the player's sprint stamina, indicating how the item affects mobility. |
+| _Decrease Attack Chance_     | `int`             | Reduces the likelihood of wolf attacks, enhancing player safety in wildlife encounters. |
+| _Increase Flee Chance_       | `int`             | Increases the chance wolves will flee on sight, offering strategic advantages in wildlife management. |
+| _Dry Near Fire_     | `float`           | Time required to dry the item next to a fire, in hours. |
+| _Dry Without Fire_  | `float`           | Time required to dry the item without a fire source, in hours. |
+| _Freeze_            | `float`           | Time it takes for the item to freeze when wet, in hours. |
+| _Main Texture_               | `Texture2D`          | Base texture name used in the UI for representing the clothing item. |
+| _Blend Texture_              | `Texture2D`          | Additional texture for visual effects in the UI representation. |
+| _Draw Layer_                 | `int`             | Determines the item's order in the drawing stack, affecting visual layering in the UI. |
+| _Implementation Type_        | `string`          | Specifies the class name for custom behavior implementation, allowing for extended functionality. |
 
 ### ModCollectibleComponent
-- **Field 1**: Explanation of Field 1.
-- **Field 2**: Explanation of Field 2.
+
+> [!NOTE]
+> This component inherits all parameters from [ModGenericComponent](https://github.com/Deaadman/ModComponentSDK/wiki/API#modgenericcomponent).
+
+| Property                     | Type                | Description |
+|------------------------------|---------------------|-------------|
+| _HUD Message Localization Key_ | `string`          | Identifies the message displayed on the HUD after the item is collected, enhancing player feedback. |
+| _Narrative Text Localization Key_ | `string`        | The key for localized narrative text associated with the item, offering backstory or information upon collection. |
+| _Text Alignment_             | `TextAlignment` | Specifies the alignment (Left, Center, Right) of the narrative text, affecting how the text is presented to the player. |
 
 ### ModCookableComponent
-- **Field 1**: Explanation of Field 1.
-- **Field 2**: Explanation of Field 2.
+
+> [!NOTE]
+> This component inherits all parameters from [ModGenericComponent](https://github.com/Deaadman/ModComponentSDK/wiki/API#modgenericcomponent).
+
+| Property                 | Type              | Description |
+|--------------------------|-------------------|-------------|
+| _Can Be Cooked_                | `bool`            | Determines whether the item can be cooked or heated. |
+| _Cooking Time_        | `int`             | The required cooking or heating time, in in-game minutes. |
+| _Amount Required_ | `int`             | Number of units of the item needed for one cooking session. |
+| _Water Amount Required_ | `float`           | Liters of water needed for cooking, applicable only to potable water. |
+| _Result_         | `DataGearAsset`   | The item produced upon completing cooking. If empty, the item is only heated. |
+| _Time Until Burnt_          | `int`             | Duration after cooking completes before the item becomes burnt, in minutes. |
+| _Type_                   | `CookableType`    | Specifies the cooking method and location appropriate for the item. |
+| _Cooking Audio_          | `DataSoundAsset`  | Audio clip played during cooking, with a default used if not specified. |
+| _Start Cooking Audio_    | `DataSoundAsset`  | Sound effect for beginning the cooking process, with a default used if not specified. |
 
 ### ModCookingPotComponent
-- **Field 1**: Explanation of Field 1.
-- **Field 2**: Explanation of Field 2.
+
+> [!NOTE]
+> This component inherits all parameters from [ModGenericComponent](https://github.com/Deaadman/ModComponentSDK/wiki/API#modgenericcomponent).
+
+| Property            | Type              | Description |
+|---------------------|-------------------|-------------|
+| _Can Cook Liquid_   | `bool`            | Specifies if the cooking pot can be used to cook or boil liquids, enhancing gameplay variety. |
+| _Can Cook Grub_     | `bool`            | Indicates whether the pot can cook canned food and similar items, expanding culinary options. |
+| _Can Cook Meat_     | `bool`            | Determines if meat can be cooked using the pot, reflecting its versatility in preparing various dishes. |
+| _Capacity_          | `float`           | The pot's total capacity for holding water, measured in liters, affecting how much liquid can be cooked or boiled at once. |
+| _Template_          | `DataGearAsset`   | A reference item used for the cooking process, potentially guiding the cooking mechanics or visual representation. |
 
 ### ModFirstAidComponent
-- **Field 1**: Explanation of Field 1.
-- **Field 2**: Explanation of Field 2.
+
+> [!NOTE]
+> This component inherits all parameters from [ModGenericComponent](https://github.com/Deaadman/ModComponentSDK/wiki/API#modgenericcomponent).
+
+| Property               | Type              | Description |
+|------------------------|-------------------|-------------|
+| _Progress Bar Localization Key_  | `string`          | The ID for localizing the message shown on the progress bar while the item is being used, enhancing user feedback. |
+| _Remedy Localization Key_          | `string`          | Localized text ID that describes the potential action or use of the item, providing clarity on its application. |
+| _Restored Condition_      | `int`             | The amount of health restored instantly by using the item, critical for gameplay balance and emergency healing. |
+| _First Aid Type_       | `FirstAidType`    | Categorizes the type of first aid provided, such as antiseptic or bandage, defining its role in the game's health system. |
+| _Use Time_  | `int`             | The duration required to apply or use the item, in seconds, adding realism and tactical decision-making in emergencies. |
+| _Amount Per Use_        | `int`             | Specifies how many of the item are consumed with each application, impacting inventory management and planning. |
+| _Use Audio_            | `DataSoundAsset`  | Audio clip played during item use, contributing to the immersive experience of administering first aid. |
 
 ### ModFoodComponent
-- **Field 1**: Explanation of Field 1.
-- **Field 2**: Explanation of Field 2.
+
+> [!NOTE]
+> This component inherits all parameters from [ModCookableComponent](https://github.com/Deaadman/ModComponentSDK/wiki/API#modcookablecomponent).
+
+| Property                     | Type              | Description |
+|------------------------------|-------------------|-------------|
+| _Decay Outdoors_     | `int`             | Decay time outdoors; '0' for indefinite preservation. |
+| _Decay Indoors_      | `int`             | Indoor decay time; '0' means it doesn't decay. |
+| _Calories_                   | `int`             | Total caloric content, scaling with weight/servings. |
+| _Servings_                   | `int`             | How many servings the item contains; '1' for complete consumption. |
+| _Eating Time_                | `int`             | Time to consume one serving, in real-time seconds. |
+| _Eating Audio_               | `DataSoundAsset`  | Audio for eating unpackaged or open food. |
+| _Eating Packaged Audio_      | `DataSoundAsset`  | Sound for consuming packaged items. |
+| _Thirst Effect_              | `int`             | Impact on thirst, with negative values increasing thirst. |
+| _Food Poisoning_             | `int`             | Chance of food poisoning from items above 20% condition. |
+| _Food Poisoning Low Condition_ | `int`           | Food poisoning risk from items below 20% condition. |
+| _Parasite Risk Increments_   | `float[]`         | Incremental risk of parasites per unit consumed. |
+| _Natural_                    | `bool`            | Indicates if the item is a natural food source. |
+| _Raw_                        | `bool`            | Specifies if the food is raw. |
+| _Drink_                      | `bool`            | Determines if the item is a liquid consumable. |
+| _Meat_                       | `bool`            | Identifies the item as animal meat. |
+| _Fish_                       | `bool`            | Designates the item as fish. |
+| _Canned_                     | `bool`            | Indicates if the food comes in a can. |
+| _Opening_                    | `bool`            | Required tool for opening. |
+| _Opening With Can Opener_    | `bool`            | Can be opened with a can opener. |
+| _Opening With Knife_         | `bool`            | Openable with a knife. |
+| _Opening With Hatchet_       | `bool`            | Hatchet can be used for opening. |
+| _Opening With Smashing_      | `bool`            | Can be opened by smashing. |
+| _Affect Condition_           | `bool`            | Influences condition recovery during sleep. |
+| _Condition Rest Bonus_       | `float`           | Condition points restored per sleep hour. |
+| _Condition Rest_     | `float`           | Effective duration for the condition rest bonus. |
+| _Affect Rest_                | `bool`            | Immediate rest change upon consumption. |
+| _Instant Rest Change_        | `float`           | Instantaneous rest adjustment post-consumption. |
+| _Rest Factor_        | `int`             | Active period for rest factor effect. |
+| _Affect Cold_                | `bool`            | Immediate cold impact upon consumption. |
+| _Instant Cold Change_        | `float`           | Immediate change in cold feeling after eating/drinking. |
+| _Cold Factor_        | `int`             | Duration for cold factor effect. |
+| _Contains Alcohol_           | `bool`            | Specifies if the item includes alcohol. |
+| _Alcohol Percentage_         | `float`           | Percentage of the item's weight attributed to alcohol. |
+| _Alcohol Uptake_     | `float`           | Time for alcohol to fully affect the player. |
+| _Vitamin C_                  | `int`             | Amount of Vitamin C provided upon consumption. |
 
 ### ModGenericComponent
-- **Field 1**: Explanation of Field 1.
-- **Field 2**: Explanation of Field 2.
+
+| Property                        | Type              | Description |
+|---------------------------------|-------------------|-------------|
+| _Display Name Localization Key_  | `string`          | Key for the item's name in the game's localization system. |
+| _Description Localizaton Key_    | `string`          | Localization key for the item's description, providing details on its use or background. |
+| _Inventory Action Localization Key_ | `string`      | Text key for the action button in the inventory, customizable for various item interactions. |
+| _Weight_                     | `float`           | The item's weight in kilograms, impacting inventory management. |
+| _Decay_                 | `int`             | Specifies how many days the item takes to decay outdoors or indoors, with '0' indicating no decay. |
+| _Max Health_                        | `float`           | Maximum durability or health points of the item, affecting its lifespan during use. |
+| _Initial Condition_             | `InitialCondition`| Sets the condition of the item when it is first discovered or crafted by the player. |
+| _Inventory Category_            | `InventoryCategory` | Determines the inventory section the item belongs to, aiding in organization. |
+| _Pick Up Audio_                 | `DataSoundAsset`  | Sound effect played upon item pickup, enhancing the immersive experience. |
+| _Put Back Audio_                | `DataSoundAsset`  | Audio played when the item is dropped, adding to realism. |
+| _Stow Audio_                    | `DataSoundAsset`  | Sound for holstering the item, if applicable. |
+| _Worn Out Audio_                | `DataSoundAsset`  | Audio cue for when the item breaks or wears out during use. |
+| _Inspect On Pickup_             | `bool`            | Whether the item is inspected in a detailed view upon pickup, contributing to player engagement. |
+| _Inspect Distance_              | `float`           | Camera distance from the item during inspection, affecting visibility. |
+| _Inspect Angles_                | `Vector3`         | Rotation angles for the item in the inspect view, allowing for detailed examination. |
+| _Inspect Offset_                | `Vector3`         | Positional offset for the item in the inspect view, for precise framing. |
+| _Inspect Scale_                 | `Vector3`         | Scale adjustments during item inspection, ensuring proper sizing. |
+| _Normal Model_                  | `GameObject`      | The default 3D model of the item for general gameplay. |
+| _Inspect Model_                 | `GameObject`      | An alternative model used during the inspection process for enhanced detail. |
 
 ### ModGenericEquippableComponent
-- **Field 1**: Explanation of Field 1.
-- **Field 2**: Explanation of Field 2.
+
+> [!NOTE]
+> This component inherits all parameters from [ModGenericComponent](https://github.com/Deaadman/ModComponentSDK/wiki/API#modgenericcomponent).
+
+| Property                  | Type              | Description |
+|---------------------------|-------------------|-------------|
+| _Equipped Model Prefab_   | `DataGearAsset`   | Identifies the 3D model to display when the item is actively equipped by the player, ensuring visual consistency with the item's equipped state. |
+| _Implementation Type_     | `string`          | Specifies the class name of the custom logic that governs how the item functions when equipped, allowing for specialized behaviors beyond the standard component functionality. |
+| _Equipping Audio_         | `DataSoundAsset`  | The sound effect played upon equipping the item, enhancing the immersive experience of using the item in the game. |
 
 ### ModLiquidComponent
-- **Field 1**: Explanation of Field 1.
-- **Field 2**: Explanation of Field 2.
+
+> [!NOTE]
+> This component inherits all parameters from [ModGenericComponent](https://github.com/Deaadman/ModComponentSDK/wiki/API#modgenericcomponent).
+
+| Property               | Type          | Description |
+|------------------------|---------------|-------------|
+| _Liquid Type_          | `LiquidType`  | Specifies the type of liquid the container holds, such as water or fuel, impacting its use within the game. |
+| _Liquid Capacity_ | `float`     | The maximum amount of liquid, in liters, that the container can hold, defining its storage capacity. |
+| _Randomized Quantity_  | `bool`        | Determines whether the initial amount of liquid in the container should be randomized, adding variability to item discovery. |
+| _Initial Amount_        | `float`       | Sets the initial liquid amount in the container, used when `RandomizedQuantity` is false to provide a specific starting quantity. |
 
 ### ModPowderComponent
-- **Field 1**: Explanation of Field 1.
-- **Field 2**: Explanation of Field 2.
+
+> [!NOTE]
+> This component inherits all parameters from [ModGenericComponent](https://github.com/Deaadman/ModComponentSDK/wiki/API#modgenericcomponent).
+
+| Property          | Type          | Description |
+|-------------------|---------------|-------------|
+| _Powder Type_     | `PowderType`  | Specifies the type of powder the container is designed to hold, such as gunpowder, defining its use within the game. |
+| _Capacity_     | `float`       | The total weight capacity of the container in kilograms, determining how much powder it can store. |
+| _Chance Full_     | `float`       | The likelihood, expressed as a percentage, that the container will be discovered fully loaded, influencing item spawn variability. |
 
 ### ModPurificationComponent
-- **Field 1**: Explanation of Field 1.
-- **Field 2**: Explanation of Field 2.
+
+> [!NOTE]
+> This component inherits all parameters from [ModGenericComponent](https://github.com/Deaadman/ModComponentSDK/wiki/API#modgenericcomponent).
+
+| Property                    | Type              | Description |
+|-----------------------------|-------------------|-------------|
+| _Purify_             | `float`           | The volume of water, in liters, that can be purified with this item, determining its efficiency in making water safe to drink. |
+| _Progress Bar Duration_ | `float`       | The duration of the purification process, measured in seconds, indicating how long the player must wait for the process to complete. |
+| _Progress Bar Localization Key_ | `string`        | Localization key for the text displayed on the progress bar during purification, enhancing user feedback. |
+| _Purify Audio_              | `DataSoundAsset`  | Audio clip played during the water purification action, contributing to the immersive experience of using the item. |
 
 ### ModRandomItemComponent
-- **Field 1**: Explanation of Field 1.
-- **Field 2**: Explanation of Field 2.
+
+> [!NOTE]
+> This component inherits all parameters from [ModGenericComponent](https://github.com/Deaadman/ModComponentSDK/wiki/API#modgenericcomponent).
+
+| Property      | Type              | Description |
+|---------------|-------------------|-------------|
+| _Item Names_  | `DataGearAsset[]` | Lists the possible gear items that can be generated by this component, enabling dynamic loot spawning and enhancing gameplay variability. |
 
 ### ModRandomWeightedItemComponent
-- **Field 1**: Explanation of Field 1.
-- **Field 2**: Explanation of Field 2.
+
+> [!NOTE]
+> This component inherits all parameters from [ModGenericComponent](https://github.com/Deaadman/ModComponentSDK/wiki/API#modgenericcomponent).
+
+| Property       | Type              | Description |
+|----------------|-------------------|-------------|
+| _Item Names_   | `DataGearAsset[]` | Lists the gear items that can potentially be generated by this component, providing a variety of outcomes for item spawns. |
+| _Item Weights_ | `int[]`           | Corresponding weights for the listed gear items, where higher values increase the chance of the item being spawned, allowing for controlled randomness in loot distribution. |
 
 ### ModResearchComponent
-- **Field 1**: Explanation of Field 1.
-- **Field 2**: Explanation of Field 2.
+
+> [!NOTE]
+> This component inherits all parameters from [ModGenericComponent](https://github.com/Deaadman/ModComponentSDK/wiki/API#modgenericcomponent).
+
+| Property                 | Type              | Description |
+|--------------------------|-------------------|-------------|
+| _Skill Type_             | `SkillType`       | Identifies the skill that is improved through research, linking the activity directly to player development. |
+| _Time Requirement_ | `int`             | The total number of hours required to fully research or study the item, reflecting the commitment needed for skill improvement. |
+| _Skill Points_           | `int`             | Specifies the amount of skill points awarded upon successful completion of the research, quantifying the learning benefit. |
+| _No Benefit At Skill Level_ | `int`          | The skill level threshold beyond which studying the item no longer provides benefits, ensuring learning resources are appropriately challenging. |
+| _Read Audio_             | `DataSoundAsset`  | The audio clip that plays during the research activity, enhancing immersion and the sense of time passage. |
 
 ### ModToolComponent
-- **Field 1**: Explanation of Field 1.
-- **Field 2**: Explanation of Field 2.
+
+> [!NOTE]
+> This component inherits all parameters from [ModGenericEquippableComponent](https://github.com/Deaadman/ModComponentSDK/wiki/API#modgenericequippablecomponent).
+
+| Property                    | Type              | Description |
+|-----------------------------|-------------------|-------------|
+| _Tool Type_                 | `ToolKind`        | Identifies the tool's general purpose, determining its applicability for various actions. |
+| _Tool Kind_                 | `ToolKind`        | Specifies the tool's specific kind for detailed action compatibility. |
+| _Degrade On Use_            | `float`           | Amount of condition the tool loses with each use, affecting its durability. |
+| _Usage_                     | `ToolUsage`       | The tool's application in crafting, repairing, or both, defining its utility. |
+| _Skill Bonus_               | `int`             | Bonus to skill level when using the tool, enhancing player efficiency. |
+| _Crafting Time Multiplier_  | `float`           | Adjusts the duration for crafting and repair tasks, influencing work speed. |
+| _Degrade Crafting_ | `float`           | Condition degradation rate per hour while crafting, determining maintenance needs. |
+| _Break Down_                | `bool`            | Indicates if the tool can be used to dismantle items, expanding its utility. |
+| _Break Down Time Multiplier_ | `float`         | Alters the time required to break down items, affecting speed of dismantlement. |
+| _Force Locks_               | `bool`            | Whether the tool can be used to force open locks, adding to its versatility. |
+| _Force Lock Audio_          | `DataSoundAsset`  | Audio played during lock forcing, enhancing the action's realism. |
+| _Ice Fishing Hole_          | `bool`            | Usability for clearing ice fishing holes, contributing to survival activities. |
+| _Ice Fishing Hole Degrade On Use_ | `float`    | Condition loss when clearing an ice fishing hole, impacting tool longevity. |
+| _Ice Fishing Hole Time_  | `int`             | Time required to clear an ice hole, measured in minutes. |
+| _Ice Fishing Hole Audio_    | `DataSoundAsset`  | Sound effect for ice hole clearing activity. |
+| _Carcass Harvesting_        | `bool`            | Applicability for carcass harvesting, essential for survival gameplay. |
+| _Per Kilogram Meat_       | `int`             | Harvest time for unfrozen meat, affecting resource gathering efficiency. |
+| _Per Kilogram Frozen Meat_ | `int`           | Time needed to harvest frozen meat, reflecting environmental challenges. |
+| _Per Hide_          | `int`             | Harvest time for hides, key for crafting and survival. |
+| _Per Gut_           | `int`             | Time to harvest guts, essential for crafting and traps. |
+| _Degrade Harvesting_ | `float`        | Tool wear rate during carcass harvesting. |
+| _Struggle Bonus_            | `bool`            | Utility in wildlife struggles, affecting survival outcomes. |
+| _Damage Multiplier_         | `float`           | Amplifies damage dealt in struggles, potentially turning the tide. |
+| _Flee Chance Multiplier_    | `float`           | Adjusts the likelihood of an animal fleeing during a struggle. |
+| _Tap Multiplier_            | `float`           | Influences the rate of struggle bar progress with each hit. |
+| _Can Puncture_              | `bool`            | Ability to cause bleed-out wounds in wildlife, adding tactical depth. |
+| _Bleedout Multiplier_       | `float`           | Modifies the duration an animal takes to bleed out, impacting hunting strategies. |
 
 ## Behaviours
 

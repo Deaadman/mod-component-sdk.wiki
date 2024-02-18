@@ -61,10 +61,14 @@ The About section provides quick access to various information sources, includin
 ---
 
 ## SDK Assets within Unity
-This section provides you with information regarding the different components and layouts of various things.
+This section provides you with information regarding the different assets and what each field does. 
+
+> [!NOTE]
+> That all of the below assets will be found within your `Assets/_ModComponent/{YOUR MOD NAME HERE}` folder once you create a new mod through the [ModDefinition Wizard](https://github.com/Deaadman/ModComponentSDK/wiki/Workspace---SDK-Information#new-mod-definition).
 
 ### Mod Definition Assets
-Description Here.
+This asset here is the core of your mod, it's here where you define the various properties of it - including which prefabs and textures are exported along with your mod.
+
 | Property            | Type                  | Description |
 |---------------------|-----------------------|-------------|
 | _Name_              | `string`              | Identifies the ModComponent by name, serving as the mod's title. |
@@ -75,8 +79,13 @@ Description Here.
 | _GEAR Prefabs_             | `GameObject[]`        | Lists the game objects, particularly equipment and items, introduced or modified by this ModComponent. |
 | _Inventory, Crafting & Paperdoll Textures_             | `Texture2D[]`         | A collection of texture assets used for UI icons and other graphical representations related to the mod. |
 
+![](https://raw.githubusercontent.com/Deaadman/ModComponentSDK/release/ModComponent/Assets/Graphics/Wiki/WorkspaceSDKInformation/ModDefinition.png)
+
 ### Mod Gear Spawns Assets
-Description Here.
+In this asset, you can define different spawn locations for any of your gear prefabs you have created. While it may look confusing for anyone new to Unity, it'll be easy to get the hang off.
+
+> [!Important]
+> For grabbing the values for scene spawns or loot table spawns, I highly recommend the [Coordinates Grabber](https://github.com/ds5678/Coordinates-Grabber) mod as it will provide those values for you.
 
 | Class                | Property                  | Type                      | Description |
 |----------------------|---------------------------|---------------------------|-------------|
@@ -91,9 +100,10 @@ Description Here.
 | `Loot Table Spawns`     | _Item Name_                | `DataGearAsset`           | Designates the item to be included in the loot table, expanding loot options. |
 |                      | _Weight_                  | `int`                     | Influences how frequently the item is selected from the loot table, balancing item rarity and availability. |
 
+![](https://raw.githubusercontent.com/Deaadman/ModComponentSDK/release/ModComponent/Assets/Graphics/Wiki/WorkspaceSDKInformation/GearSpawns.png)
 
 ### Mod Localization Assets
-Description Here.
+This asset is where you define your localization keys for anything, whether it's components, behaviours or blueprints - you can translate to any of the available languages below.
 
 | Class               | Property            | Type                  | Description |
 |---------------------|---------------------|-----------------------|-------------|
@@ -118,3 +128,5 @@ Description Here.
 |                     | _Italian_           | `string`              | Localization for the Italian language. |
 |                     | _Polish_            | `string`              | Localization for the Polish language. |
 |                     | _Ukrainian_         | `string`              | Localization for the Ukrainian language. |
+
+![](https://raw.githubusercontent.com/Deaadman/ModComponentSDK/release/ModComponent/Assets/Graphics/Wiki/WorkspaceSDKInformation/Localizations.png)

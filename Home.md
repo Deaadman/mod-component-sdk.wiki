@@ -7,7 +7,7 @@ Welcome to the ModComponent SDK Wiki! This resource hub is dedicated to providin
 
 ### Getting Started
 - [**Unity Setup**](https://github.com/Deaadman/ModComponentSDK/wiki/Unity-Setup): Step-by-step instructions to set up the ModComponent SDK in your Unity environment.
-- [**Workspace Setup**](https://github.com/Deaadman/ModComponentSDK/wiki/Workspace-Setup): A guide for configuring your Unity workspace to easily create ModComponents.
+- [**Workspace Information**](https://github.com/Deaadman/ModComponentSDK/wiki/Workspace-Information): A guide for configuring your Unity workspace to easily create ModComponents.
 
 ### Tutorials, Tips and Guides
 - [**Beginner's Guide**](https://github.com/Deaadman/ModComponentSDK/wiki/Beginner's-Guide): Learn how to create your first GEAR item within the SDK.

@@ -28,4 +28,4 @@ Welcome to the ModComponent SDK Wiki! This resource hub is dedicated to providin
 - ~~[**ModComponent SDK**](): Information regarding contributing to the ModComponent SDK itself.~~
 
 > [!NOTE]
-> Please be aware that much of this documentation is still **Work-In-Progress**. So please be patient as pages and information are ironed out.
+> Please be aware that much of this documentation is still **Work-In-Progress**. So please be patient as pages and information are ironed out for simplicity, and readability.

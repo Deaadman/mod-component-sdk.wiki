@@ -1,6 +1,6 @@
 This guide is dedicated to walking you through the myriad of features available in Unity once you've installed the ModComponent SDK. The SDK introduces a new suite of tools into Unity's toolbar, designed to streamline the modding process and enhance your productivity.
 
-## SDK Toolbar Options within Unity
+## ModComponent SDK Toolbar Options
 With the ModComponent SDK installed, Unity's toolbar is enriched with a new set of tools. These tools are meticulously organized into sections, making it easier for you to navigate and utilize them efficiently.
 
 ![](https://raw.githubusercontent.com/Deaadman/ModComponentSDK/release/ModComponent/Assets/Graphics/Wiki/WorkspaceSDKInformation/ModComponentSDKDropdownToolbar.png)
@@ -60,7 +60,7 @@ The About section provides quick access to various information sources, includin
 
 ---
 
-## SDK Assets within Unity
+## ModComponent SDK Assets
 This section provides you with information regarding the different assets and what each field does. 
 
 > [!NOTE]

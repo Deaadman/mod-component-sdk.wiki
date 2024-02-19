@@ -18,14 +18,14 @@ Welcome to the ModComponent SDK Wiki! This resource hub is dedicated to providin
 - [**Example Mod**](https://github.com/Deaadman/ExampleModSDK): Explore an example mod template to understand practical implementations.
 
 ### Community and Support
-- ~~[**FAQ Section**](): Answers to commonly asked questions.~~
-- [**Issue Tracker**](https://github.com/Deaadman/ModComponentSDK/issues): Report and track bugs or suggest new features.
+- [**FAQ Section**](): Answers to commonly asked questions.
+- [**Issue Tracker**](https://github.com/Deaadman/ModComponentSDK/issues): Report or track bugs.
 - [**Changelog**](https://github.com/Deaadman/ModComponentSDK/releases): View new features, improvements and bug fixes as new updates are pushed.
 - [**Discord**](https://discord.gg/2mnXAZfGXQ): Engage with the entire TLD Modding community.
 
 ### Contributions
-- ~~[**Wiki**](): Information regarding contributing to the documentation of the ModComponent SDK.~~
-- ~~[**ModComponent SDK**](): Information regarding contributing to the ModComponent SDK itself.~~
+- [**Wiki**](https://github.com/Deaadman/ModComponentSDK/wiki/Contributions#contributing-to-the-wiki): Information regarding contributing to the documentation / wiki of the ModComponent SDK.
+- [**ModComponent SDK**](https://github.com/Deaadman/ModComponentSDK/wiki/Contributions#contributing-to-the-modcomponent-sdk): Information regarding contributing to the ModComponent SDK itself.
 
 > [!NOTE]
-> Please be aware that much of this documentation is still **Work-In-Progress**. So please be patient as pages and information are ironed out for simplicity, and readability.
+> Please be aware that much of this documentation is still **Under Construction**. So please be patient as pages and information are ironed out for simplicity, and readability.

@@ -8,12 +8,12 @@ This guide however will not cover more 'advanced' components such as [Blueprints
 ## Creating a New Mod
 
 ### Step 1: Validating Project
-- This is a crucial step as this mod heavily depends on all the assets generated. Navigate to 'ModComponentSDK' > '[Validate Project](https://github.com/Deaadman/ModComponentSDK/wiki/Workspace-Information#validate-project)', and import all the Data Assets if you haven't done so already.
+- This is a crucial step as this mod heavily depends on all the assets generated. To ensure this step has been completed, navigate to `ModComponentSDK > Validate Project`, and import all the Data Assets if you haven't done so already.
 
 ![](https://raw.githubusercontent.com/Deaadman/ModComponentSDK/release/ModComponent/Assets/Graphics/Wiki/BeginnersGuide/ValidatingProject.png)
 
-### Step 2: Creating a New ModDefintion
-- Now navigate to 'ModComponentSDK' > '[New Mod Definition](https://github.com/Deaadman/ModComponentSDK/wiki/Workspace-Information#new-mod-definition)'. Then enter in the name of your mod and the author. This will then create a new folder at `Assets/_ModComponent/{YOUR MOD NAME HERE}`.
+### Step 2: Creating a New ModDefinition
+- Now navigate to `ModComponentSDK > New Mod Definition`. Then enter in the name of your mod and the author. This will then create a new folder at `Assets/_ModComponent/{YOUR MOD NAME HERE}`.
 
 ![](https://raw.githubusercontent.com/Deaadman/ModComponentSDK/release/ModComponent/Assets/Graphics/Wiki/BeginnersGuide/CreateModDefinition.png)
 
@@ -27,7 +27,7 @@ This guide however will not cover more 'advanced' components such as [Blueprints
 ## Creating a New GEAR Item
 
 ### Step 1: Creating Workspace Folder
-- Now we can actually move onto creating a new GEAR item. First we need to define a new folder to put all of our stuff, this includes Meshs, Textures, Materials, Prefabs, etc. For this tutorial we will be putting everything within a new folder created at the `Assets` root folder. So at `Assets/TutorialMod`.
+- Now we can actually move onto creating a new GEAR item. First we need to define a new folder to put all of our stuff, this includes Meshes, Textures, Materials, Prefabs, etc. For this tutorial we will be putting everything within a new folder created at the `Assets` root folder. So at `Assets/TutorialMod`.
 
 ![](https://raw.githubusercontent.com/Deaadman/ModComponentSDK/release/ModComponent/Assets/Graphics/Wiki/BeginnersGuide/FolderStructure.png)
 
@@ -43,7 +43,7 @@ This guide however will not cover more 'advanced' components such as [Blueprints
 ![](https://raw.githubusercontent.com/Deaadman/ModComponentSDK/release/ModComponent/Assets/Graphics/Wiki/BeginnersGuide/ImportedAssets.png)
 
 ### Step 3: Creating a new Prefab
-- Now that all the assets are imported, we can get to the good stuff - actually creating the GEAR prefab item. To begin, right-click in your `Prefabs` folder (or however you've setup your workspace) and select 'Create' > 'Prefab'. From here, name it according to what the item is. In my case it'll be called `GEAR_Cube`. From here, double-click the prefab - this will bring you into the prefabs workspace.
+- Now that all the assets are imported, we can get to the good stuff - actually creating the GEAR prefab item. To begin, right-click in your `Prefabs` folder (or however you've setup your workspace) and select `Create > Prefab`. From here, name it according to what the item is. In my case it'll be called `GEAR_Cube`. From here, double-click the prefab - this will bring you into the prefabs workspace.
 
 ![](https://raw.githubusercontent.com/Deaadman/ModComponentSDK/release/ModComponent/Assets/Graphics/Wiki/BeginnersGuide/NewPrefab.png)
 ![](https://raw.githubusercontent.com/Deaadman/ModComponentSDK/release/ModComponent/Assets/Graphics/Wiki/BeginnersGuide/PrefabWorkspace.png)
@@ -82,17 +82,17 @@ This guide however will not cover more 'advanced' components such as [Blueprints
 ## Exporting
 
 ### Step 1: Adding Prefabs and Texture to the ModDefinition
-- Now you have officially created your first GEAR item! Now navigate back to your [Mod Definition](https://github.com/Deaadman/ModComponentSDK/wiki/Workspace-Information#mod-definition-assets) asset that was created at the beginning. Notice the two fields `GEAR Prefabs` and `Inventory, Crafting & Paperdoll Textures`. Now we need to expand those fields and add our new prefab and inventory texture which we created and imported eariler.
+- Now you have officially created your first GEAR item! Now navigate back to your [Mod Definition](https://github.com/Deaadman/ModComponentSDK/wiki/Workspace-Information#mod-definition-assets) asset that was created at the beginning. Notice the two fields `GEAR Prefabs` and `Inventory, Crafting & Paperdoll Textures`. Now we need to expand those fields and add our new prefab and inventory texture which we created and imported earlier.
 
 ![](https://github.com/Deaadman/ModComponentSDK/blob/release/ModComponent/Assets/Graphics/Wiki/BeginnersGuide/ModDefinitionCompleted.png)
 
 ### Step 2: Opening Mod Manager
-- Now we need to open the [Mod Manager](https://github.com/Deaadman/ModComponentSDK/wiki/Workspace-Information#mod-manager) so we can view the contents of our mod and so we can export it. Navigate to 'ModComponentSDK' > '[Mod Manager](https://github.com/Deaadman/ModComponentSDK/wiki/Workspace-Information#mod-manager)' and dock it somewhere in your project as you will use it quite often. From there you should see your newly created [Mod Definition](https://github.com/Deaadman/ModComponentSDK/wiki/Workspace-Information#mod-definition-assets) and the prefabs and textures which we recently attached to the [Mod Definition](https://github.com/Deaadman/ModComponentSDK/wiki/Workspace-Information#mod-definition-assets).
+- Now we need to open the [Mod Manager](https://github.com/Deaadman/ModComponentSDK/wiki/Workspace-Information#mod-manager) so we can view the contents of our mod and so we can export it. Navigate to `ModComponentSDK > Mod Manager` and dock it somewhere in your project as you will use it quite often. From there you should see your newly created [Mod Definition](https://github.com/Deaadman/ModComponentSDK/wiki/Workspace-Information#mod-definition-assets) and the prefabs and textures which we recently attached to the [Mod Definition](https://github.com/Deaadman/ModComponentSDK/wiki/Workspace-Information#mod-definition-assets).
 
 ![](https://github.com/Deaadman/ModComponentSDK/blob/release/ModComponent/Assets/Graphics/Wiki/BeginnersGuide/ModManagerExportReady.png)
 
 > [!Note]
-> If you don't see anything, click the refresh button - otherwise you must've misfollowed a step.
+> If you don't see anything, click the refresh button - otherwise you must've screwed up a step.
 
 ### Step 3: Exporting Mod
 - One all of that has been done, select your [Mod Definition](https://github.com/Deaadman/ModComponentSDK/wiki/Workspace-Information#mod-definition-assets) within the [Mod Manager](https://github.com/Deaadman/ModComponentSDK/wiki/Workspace-Information#mod-manager). This will allow you to export your selected mod by clicking the export mod button. From there choose a location to save your `.modcomponent` and launch The Long Dark!

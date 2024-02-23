@@ -57,7 +57,7 @@ This guide however will not cover more 'advanced' components such as [Blueprints
 
 ![](https://github.com/Deaadman/ModComponentSDK/blob/release/ModComponent/Assets/Graphics/Wiki/BeginnersGuide/NewGearItem.png)
 
-### Step 5: Adding colliders.
+### Step 8: Adding colliders.
 - From the hierarchy panel, select the root of your prefab again. In my case it's `GEAR_Cube`, then on your Inspector panel on the right, select the `Add Component` button and search for `collider`. Select any collider which will suit the shape of your item the best and apply it. Resize the collider appropriately.
 
 ![](https://github.com/Deaadman/ModComponentSDK/blob/release/ModComponent/Assets/Graphics/Wiki/BeginnersGuide/GearItemCollider.png)
@@ -65,7 +65,7 @@ This guide however will not cover more 'advanced' components such as [Blueprints
 > [!Warning]
 > Make sure that the collider is on the root GameObject which for me is `GEAR_Cube` and **NOT** the mesh GameObject.
 
-### Step 8: Adding functionality.
+### Step 9: Adding functionality.
 - Now onto the fun stuff. On the same root GameObject, select the `Add Component` again and search for `Mod`. This will bring up every [Components](https://github.com/Deaadman/ModComponentSDK/wiki/API#components), [Behaviours](https://github.com/Deaadman/ModComponentSDK/wiki/API#behaviours) and [Blueprints](https://github.com/Deaadman/ModComponentSDK/wiki/API#blueprints) available to use on your new GEAR item. For this example, we will only be attaching the [ModGenericComponent](https://github.com/Deaadman/ModComponentSDK/wiki/API#modgenericcomponent) to our prefab. 
 - Adjust the different fields to your liking, so go crazy! You can view what I have set my fields to under each category below.
 - After doing all that, make sure to have your prefab by holding `CTRL` + `S`.
@@ -81,12 +81,12 @@ This guide however will not cover more 'advanced' components such as [Blueprints
 
 ## Exporting
 
-### Step 9: Adding Prefabs and Texture to the ModDefinition
+### Step 10: Adding Prefabs and Texture to the ModDefinition
 - Now you have officially created your first GEAR item! Now navigate back to your [Mod Definition](https://github.com/Deaadman/ModComponentSDK/wiki/Workspace-Information#mod-definition-assets) asset that was created at the beginning. Notice the two fields `GEAR Prefabs` and `Inventory, Crafting & Paperdoll Textures`. Now we need to expand those fields and add our new prefab and inventory texture which we created and imported earlier.
 
 ![](https://github.com/Deaadman/ModComponentSDK/blob/release/ModComponent/Assets/Graphics/Wiki/BeginnersGuide/ModDefinitionCompleted.png)
 
-### Step 10: Opening Mod Manager
+### Step 11: Opening Mod Manager
 - Now we need to open the [Mod Manager](https://github.com/Deaadman/ModComponentSDK/wiki/Workspace-Information#mod-manager) so we can view the contents of our mod and so we can export it. Navigate to `ModComponentSDK > Mod Manager` and dock it somewhere in your project as you will use it quite often. From there you should see your newly created [Mod Definition](https://github.com/Deaadman/ModComponentSDK/wiki/Workspace-Information#mod-definition-assets) and the prefabs and textures which we recently attached to the [Mod Definition](https://github.com/Deaadman/ModComponentSDK/wiki/Workspace-Information#mod-definition-assets).
 
 ![](https://github.com/Deaadman/ModComponentSDK/blob/release/ModComponent/Assets/Graphics/Wiki/BeginnersGuide/ModManagerExportReady.png)
@@ -94,7 +94,7 @@ This guide however will not cover more 'advanced' components such as [Blueprints
 > [!Note]
 > If you don't see anything, click the refresh button - otherwise you must've screwed up a step.
 
-### Step 11: Exporting Mod
+### Step 12: Exporting Mod
 - One all of that has been done, select your [Mod Definition](https://github.com/Deaadman/ModComponentSDK/wiki/Workspace-Information#mod-definition-assets) within the [Mod Manager](https://github.com/Deaadman/ModComponentSDK/wiki/Workspace-Information#mod-manager). This will allow you to export your selected mod by clicking the export mod button. From there choose a location to save your `.modcomponent` and launch The Long Dark!
 
 ![](https://raw.githubusercontent.com/Deaadman/ModComponentSDK/release/ModComponent/Assets/Graphics/Wiki/BeginnersGuide/ExportingMod.png)

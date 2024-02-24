@@ -20,7 +20,7 @@ Welcome to the ModComponent SDK Wiki! This official documentation hub is dedicat
 ### Community and Support
 - [**FAQ Section**](https://github.com/Deaadman/ModComponentSDK/wiki/FAQ): Answers to commonly asked questions.
 - [**Reporting / Requesting**](https://github.com/Deaadman/ModComponentSDK/issues/new/choose): Choose any of the following templates to request or report something.
-- [**Contributions**](https://github.com/Deaadman/ModComponentSDK/wiki/Contributions) Anything relating to contributing to various parts of the SDK.
+- [**Contributions**](https://github.com/Deaadman/ModComponentSDK/wiki/Contributions): Anything relating to contributing to various parts of the SDK.
 - [**Discord**](https://discord.gg/2mnXAZfGXQ): Engage with the entire long dark modding community.
 - [**Changelog**](https://github.com/Deaadman/ModComponentSDK/releases): Updates regarding features, improvements or bug fixes.
 

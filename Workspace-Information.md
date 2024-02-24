@@ -1,35 +1,41 @@
-This guide is dedicated to walking you through the myriad of features available in Unity once you've installed the ModComponent SDK. The SDK introduces a new suite of tools into Unity's toolbar, designed to streamline the modding process and enhance your productivity.
+This following guide is geared more towards information, more specifically what is contained within this SDK when it comes to the Unity Editor. Everything that you will find below, covers much of what the purpose of certain things do within this SDK. So if you unsure of anything, you'll most likely want to refer to here.
 
-## ModComponent SDK Toolbar Options
-With the ModComponent SDK installed, Unity's toolbar is enriched with a new set of tools. These tools are meticulously organized into sections, making it easier for you to navigate and utilize them efficiently.
+## SDK Unity Toolbar Options
+Once the SDK is installed, you'll see another option pop up along Unity's toolbar. The new option is labelled `ModComponent SDK` as appropriate, and once clicked it reveals more options which will all serve unique purposes.
+
+The options are shown as illustrated by the screenshot below.
 
 ![](https://raw.githubusercontent.com/Deaadman/ModComponentSDK/release/ModComponent/Assets/Graphics/Wiki/WorkspaceSDKInformation/ModComponentSDKDropdownToolbar.png)
 
 ---
 
 ### Mod Manager
-The Mod Manager acts as the central hub for managing the mods you're working on. It's advisable to dock this window within your Unity Workspace for easy access, as you'll frequently need to refer to it.
+Beginning with the Mod Manager, it acts as a central hub for managing the various mods you are working on. Usually when creating mods, it's useful to dock this somewhere in your Unity Project as you'll need to export your mods this way.
 
-- **Layout:** The window is divided into three main sections:
-  - **Top:** Features three buttons - Refresh (reloads the tree view), Docs (opens the SDK's wiki page in a browser), and Export (exports the selected mod).
-  - **Middle:** A tree view displaying your mods, subdivided by prefabs and textures, allowing you to expand each section to view the gear items and textures added to your mod.
-  - **Bottom:** Includes "Expand All" and "Collapse All" buttons for quality of life improvements, especially useful when the Unity Workspace refreshes during mod exportation.
+The Mod Manager itself it split into three different sections, these include:
+- By starting at the top, you can see it features three buttons. A refresh button which reloads the tree view, a docs button which opens the SDK's wiki page in your default browser, and finally the export button which exports the currently selected mod.
+- Making our way down to the center, it provides a tree view that displays all your mods, subdivided into prefabs and textures, allowing you to expand each section to view the gear items and textures included with your mod.
+- Finally at the button, it includes an expand all and collapse all buttons for quality of life improvements, especially useful when the Unity Workspace refreshes after exporting your mod.
+
+Below is a preview of what the Mod Manager looks like within the Unity Editor.
 
 ![](https://raw.githubusercontent.com/Deaadman/ModComponentSDK/release/ModComponent/Assets/Graphics/Wiki/WorkspaceSDKInformation/ModManager.png)
 
 ---
 
 ### New Mod Definition
-Creating a new mod is streamlined with a Wizard menu, guiding you through the process of defining your mod's metadata.
+When it comes to creating a new mod, there is an option which brings up a creation wizard to initialize your mod with some metadata fields.
 
-- **Process:** Upon opting to create a new mod, you're prompted to enter the `Mod Name` and `Mod Author`. After creation, a new ModDefinition ScriptableObject is generated in `Assets/_ModComponent/{YOUR MOD NAME HERE}`, where you can further edit details like `Version`, `Required Mods`, and `Requires DLC`.
+Upon selecting this option, it opens a new wizard that prompts the user to enter the `Mod Name` and `Mod Author`. After doing so, and selecting the `Create` button in the bottom right. A new [Mod Definition](https://github.com/Deaadman/ModComponentSDK/wiki/Workspace-Information#mod-definition-assets) asset is generated at `Assets/_ModComponent/{YOUR MOD NAME HERE}`, where you can further edit details like `Version`, `Required Mods`, and `Requires DLC`.
+
+The wizard menu is quite straightforward and easy to understand via the below image.
 
 ![](https://raw.githubusercontent.com/Deaadman/ModComponentSDK/release/ModComponent/Assets/Graphics/Wiki/WorkspaceSDKInformation/ModDefinitionWizard.png)
 
 ### Validate GEAR Prefab
-This feature allows for a quick review of your GEAR prefabs for any potential errors, ensuring compatibility with ModComponent upon game load.
+This option is quite a useful feature when quickly checking for any potential errors before loading into the game. It allows you to select any one of your GEAR prefabs, then check for anything which may error.
 
-- **Layout:** Similar to the Mod Manager, it comprises three sections - top (prefab selection), middle (displays checks and outcomes), and bottom (validation process initiation and results summary).
+Similar to the Mod Manager, it contains three sections. Beginning with the top, it allows you to select any one of your prefabs. The center displays the checks it's put through, then displays whether they were successful or not. Finally the bottom contains a button to actually validate the prefab as well as showing the results as a summary.
 
 ![](https://raw.githubusercontent.com/Deaadman/ModComponentSDK/release/ModComponent/Assets/Graphics/Wiki/WorkspaceSDKInformation/ValidatePrefabBefore.png)
 ![](https://raw.githubusercontent.com/Deaadman/ModComponentSDK/release/ModComponent/Assets/Graphics/Wiki/WorkspaceSDKInformation/ValidatePrefabAfter.png)
@@ -40,21 +46,23 @@ This feature allows for a quick review of your GEAR prefabs for any potential er
 ---
 
 ### Validate Project
-Validation is crucial for new SDK installations, ensuring your project's compatibility with ModComponent.
+This validate project option is critical for a new installation, or update of the SDK. It contains various Data Assets which will be used for creating your custom GEAR items.
 
-- **Checks:** The validation process includes verifying the optional installation of the Example Mod and the mandatory presence of Data Assets, which are vital for integrating both vanilla and modded items, sounds, scenes, and more into your project.
+Once selected, the validation process first checks to see if you have any Data Assets missing in your Unity Project, if so it then forces you to generate them all. These Data Assets ranging from Vanilla to Modded items including GEAR items, sounds, scenes and more. However, before this process, the user is optionally asked on whether they want to install the [Example Mod]() or not, this is completely optional.
 
 ![](https://raw.githubusercontent.com/Deaadman/ModComponentSDK/release/ModComponent/Assets/Graphics/Wiki/WorkspaceSDKInformation/ProjectValidator.png)
 
 ### Check for Updates
-This function performs version checks for both the Example Mod and the ModComponent SDK against their latest versions on GitHub, facilitating easy updates directly from the interface.
+Similar to the option previously, instead of installing things it updates things. As of right now it currently checks your installed SDK version across the latest version on this GitHub Repository. Same goes with the Example Mod, that is if you have it installed.
 
 ![](https://raw.githubusercontent.com/Deaadman/ModComponentSDK/release/ModComponent/Assets/Graphics/Wiki/WorkspaceSDKInformation/UpdateChecker.png)
 
 ---
 
 ### About
-The About section provides quick access to various information sources, including the current SDK version, supported The Long Dark version, and acknowledgments to contributors. It serves as a gateway to further resources and community connections.
+The about option is simply there more for an option for various sources of information. It includes the current SDK version installed, supported versions for other things such as ModComponent, The Long Dark and Modders Toolbox - with more to explore.
+
+You can see that the image below clearly shows what was described above.
 
 ![](https://raw.githubusercontent.com/Deaadman/ModComponentSDK/release/ModComponent/Assets/Graphics/Wiki/WorkspaceSDKInformation/AboutSection.png)
 
@@ -76,7 +84,7 @@ This asset here is the core of your mod, it's here where you define the various 
 | _Version_           | `string`              | Tracks the version of the ModComponent, useful for updates and compatibility checks. |
 | _Required Mods_      | `string[]`            | Enumerates other mods needed for this ModComponent to function, ensuring all dependencies are met. |
 | _Requires DLC_       | `bool`                | Indicates whether the Tales of The Far Territory (TFTFT) DLC is necessary for the mod's operations. |
-| _GEAR Prefabs_             | `GameObject[]`        | Lists the game objects, particularly equipment and items, introduced or modified by this ModComponent. |
+| _GEAR Prefabs_             | `GameObject[]`        | A list of GEAR item prefabs, introduced by this ModComponent. |
 | _Inventory, Crafting & Paperdoll Textures_             | `Texture2D[]`         | A collection of texture assets used for UI icons and other graphical representations related to the mod. |
 
 ![](https://raw.githubusercontent.com/Deaadman/ModComponentSDK/release/ModComponent/Assets/Graphics/Wiki/WorkspaceSDKInformation/ModDefinition.png)
@@ -130,3 +138,6 @@ This asset is where you define your localization keys for anything, whether it's
 |                     | _Ukrainian_         | `string`              | Localization for the Ukrainian language. |
 
 ![](https://raw.githubusercontent.com/Deaadman/ModComponentSDK/release/ModComponent/Assets/Graphics/Wiki/WorkspaceSDKInformation/Localizations.png)
+
+> [!NOTE]
+> This page will be further expanded, next to include each Data Asset.

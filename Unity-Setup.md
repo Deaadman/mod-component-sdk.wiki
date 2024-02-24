@@ -6,7 +6,7 @@ To ensure a successful setup, begin by following the steps below - only doing th
 ### Step 1: Pre-Requisites
 We need to ensure that the following pre-requisites are installed on your device, in our case it's only [Git](https://git-scm.com/).
 
-- Begin by going to the [Git Download Page](https://git-scm.com/downloads) and download the latest version of [Git](https://git-scm.com/) for your operating system. As of writing, the latest version is `2.43.2`.
+- Begin by going to the [Git Download Page](https://git-scm.com/downloads) and download the latest version of [Git](https://git-scm.com/) for your operating system.
 - From there, execute the installer and follow the on-screen instructions provided. There are quite a few options to configure during the installation, but for our use-case you can leave them all default.
 - After the installation is successful, you are **required** to reboot your machine in order for the Unity Editor to recognise Git's path on your system.
 

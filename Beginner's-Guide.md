@@ -34,8 +34,8 @@ This guide however will not cover more 'advanced' components such as [Blueprints
 > [!Note]
 > While organising everything within your assets folder is optional, it's recommended for an easier workflow process. You could copy the image above as an example.
 
-> [!Warning]
-> The assets for this mod cannot be in the same folder in which the ModDefinition was created.
+> [!Important]
+> **DO NOT** put your assets for this mod within the same folder in which the ModDefinition was created.
 
 ### Step 5: Importing Assets
 - Once you have created your workspace folder and it's layout. Import any assets you will be using for your GEAR item, this includes any meshes or textures.

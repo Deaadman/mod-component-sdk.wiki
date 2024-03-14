@@ -399,6 +399,9 @@ Behaviours are scripts that can be attached to items to provide additional funct
 | _Yield Names_       | `DataGearAsset[]`   | An array of the names of items that the player will receive upon harvesting. This directly ties the harvestable items to their in-game counterparts. |
 | _Required Tool Names_ | `DataGearAsset[]` | An array listing the names of tools required for harvesting. If left empty, it implies that the item can be harvested by hand, offering flexibility in how harvesting mechanics are implemented. |
 
+> [!Warning]
+> This behaviour won't work correctly if the `Duration` field is set to a value of `1` or less.
+
 ### ModMillableBehaviour
 
 | Property                   | Type              | Description |

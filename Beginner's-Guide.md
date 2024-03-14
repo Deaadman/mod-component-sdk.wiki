@@ -74,9 +74,6 @@ This guide however will not cover more 'advanced' components such as [Blueprints
 ![](https://github.com/Deaadman/ModComponentSDK/blob/release/ModComponent/Assets/Graphics/Wiki/BeginnersGuide/PrefabAudioFields.png)
 ![](https://github.com/Deaadman/ModComponentSDK/blob/release/ModComponent/Assets/Graphics/Wiki/BeginnersGuide/PrefabInspectFields.png)
 
-> [!Note]
-> Do not copy the values above as they are simply for visual representation, they will not apply to your custom GEAR Prefab.
-
 ---
 
 ## Exporting

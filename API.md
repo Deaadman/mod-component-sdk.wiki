@@ -395,9 +395,15 @@ Behaviours are scripts that can be attached to items to provide additional funct
 |---------------------|---------------------|-------------|
 | _Audio_             | `DataSoundAsset`    | The audio clip that plays during the harvesting process. This enhances the immersion by providing auditory feedback to the player. |
 | _Duration_           | `int`               | The time required to harvest the item, measured in in-game minutes. This defines how long the player must spend to complete the harvesting action. |
-| _Yield Counts_      | `int[]`             | An array specifying the quantity of each item produced through harvesting. This allows modders to define the exact amount of resources players receive. |
-| _Yield Names_       | `DataGearAsset[]`   | An array of the names of items that the player will receive upon harvesting. This directly ties the harvestable items to their in-game counterparts. |
+| _Yields_ | `Yields[]` | An array list containing two fields for simplicity. |
 | _Required Tool Names_ | `DataGearAsset[]` | An array listing the names of tools required for harvesting. If left empty, it implies that the item can be harvested by hand, offering flexibility in how harvesting mechanics are implemented. |
+
+**Yields Properties:**
+
+| Property      | Type            | Description |
+|---------------|-----------------|-------------|
+| _Yield Counts_      | `int`             | An array specifying the quantity of each item produced through harvesting. This allows modders to define the exact amount of resources players receive. |
+| _Yield Names_       | `DataGearAsset`   | An array of the names of items that the player will receive upon harvesting. This directly ties the harvestable items to their in-game counterparts. |
 
 > [!Warning]
 > This behaviour won't work correctly if the `Duration` field is set to a value of `1` or less.
@@ -407,13 +413,25 @@ Behaviours are scripts that can be attached to items to provide additional funct
 | Property                   | Type              | Description |
 |----------------------------|-------------------|-------------|
 | _Repair Duration_  | `int`             | Specifies the time required to repair the item, in minutes. This helps define the investment needed to maintain or fix the item. |
-| _Repair Required Gear_     | `DataGearAsset[]` | Lists the specific items necessary for the repair process. This adds a layer of complexity and realism to the repair mechanics. |
-| _Repair Required Gear Units_ | `int[]`         | Details the quantity of each required item for repair, allowing modders to set precise requirements for the repair task. |
+| _Repair Required_ | `Repair Required[]` | An array list containing two fields for simplicity. |
 | _Can Restore From Worn Out_ | `bool`           | Indicates whether the item can be repaired from a completely damaged (ruined) state, offering flexibility in item durability and maintenance. |
 | _Recovery Duration_ | `int`             | The time required to fully restore the item from a worn-out state, in minutes. This parameter sets the duration for a complete restoration process. |
-| _Restore Required Gear_    | `DataGearAsset[]` | Identifies the gear needed for restoring the item. This property is crucial for defining the resources required for item restoration. |
-| _Restore Required Gear Units_ | `int[]`         | Specifies the amount of each gear item needed for restoration, providing clear guidelines for what players need to gather or prepare. |
+| _Restore_ Required_ | `Restore Required[]` | An array list containing two fields for simplicity. |
 | _Skill_                    | `SkillType`          | The skill associated with repairing or restoring this item, linking the action to player abilities and progression within the game. |
+
+**Repair Required Properties:**
+
+| Property      | Type            | Description |
+|---------------|-----------------|-------------|
+| _Repair Required Gear_     | `DataGearAsset` | Lists the specific items necessary for the repair process. This adds a layer of complexity and realism to the repair mechanics. |
+| _Repair Required Gear Units_ | `int`         | Details the quantity of each required item for repair, allowing modders to set precise requirements for the repair task. |
+
+**Restore Required Properties:**
+
+| Property      | Type            | Description |
+|---------------|-----------------|-------------|
+| _Restore Required Gear_    | `DataGearAsset` | Identifies the gear needed for restoring the item. This property is crucial for defining the resources required for item restoration. |
+| _Restore Required Gear Units_ | `int`         | Specifies the amount of each gear item needed for restoration, providing clear guidelines for what players need to gather or prepare. |
 
 ### ModRepairableBehaviour
 
@@ -423,8 +441,14 @@ Behaviours are scripts that can be attached to items to provide additional funct
 | _Duration_          | `int`             | The time required to repair the item, measured in in-game minutes. This sets the duration of effort needed to restore the item's condition. |
 | _Condition_        | `int`             | The amount of condition that is restored to the item through the repair process. This quantifies the effectiveness of repairs. |
 | _Required Tools_   | `DataGearAsset[]` | Lists the tools that are suitable for the repair process. At least one of these tools will be needed to carry out repairs, adding a layer of strategy and resource management to maintenance activities. |
-| _Material Names_   | `DataGearAsset[]` | Specifies the materials that are required for repairing the item. This detail allows modders to tailor repair requirements to fit the game's resource economy and difficulty level. |
-| _Material Counts_  | `int[]`           | The quantity of each required material for the repair, providing clear guidelines on the resources players need to accumulate for maintenance tasks. |
+| _Materials_ | `Materials[]` | An array list containing two fields for simplicity. |
+
+**Materials Properties:**
+
+| Property      | Type            | Description |
+|---------------|-----------------|-------------|
+| _Material Names_   | `DataGearAsset` | Specifies the materials that are required for repairing the item. This detail allows modders to tailor repair requirements to fit the game's resource economy and difficulty level. |
+| _Material Counts_  | `int`           | The quantity of each required material for the repair, providing clear guidelines on the resources players need to accumulate for maintenance tasks. |
 
 ### ModScentBehaviour
 

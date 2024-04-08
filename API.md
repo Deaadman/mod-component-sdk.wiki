@@ -503,8 +503,8 @@ Blueprints are scripts that can be attached to items to provide craftable recipe
 |---------------------------|---------------------|-------------|
 | _Name (Optional)_                    | `string`            | An optional identifier for the blueprint, mainly used for error logging purposes. |
 | _Required Gear_            | `GearRequirement[]` | Lists the items and their quantities necessary for crafting the specified item. |
-| _Kerosene Required_  | `float`             | The volume of kerosene (in liters) required for the crafting process. |
-| _Gunpowder Required_     | `float`             | The weight of gunpowder (in kilograms) needed for crafting. |
+| _Required Liquid_      | `LiquidRequirement[]` | Details the liquid ingredients necessary for the recipe, specifying the types and volumes needed. |
+| _Required Powder_      | `PowderRequirement[]` | Lists the powdered ingredients needed, including their types and quantities required for the recipe. |
 | _Required Tool_            | `DataGearAsset`     | Identifies the essential tool for the crafting process. |
 | _Optional Tools_           | `DataGearAsset[]`   | Specifies additional tools that can either speed up the crafting process or be used as alternatives to the primary tool. |
 | _Required Crafting Location_ | `WorkbenchType`    | Defines the specific location type where the item must be crafted, such as a workbench or forge. |
@@ -523,6 +523,21 @@ Blueprints are scripts that can be attached to items to provide craftable recipe
 |---------------|-----------------|-------------|
 | _Gear Item_    | `DataGearAsset` | The specific item required for the crafting process. |
 | _Count_       | `int`           | The number of the specified item needed to complete the craft. |
+| _Unit_       | `UnitType`           | The type of unit in which this item should be measured in. |
+
+**Required Powder Properties:**
+
+| Property              | Type              | Description |
+|-----------------------|-------------------|-------------|
+| _Powder Item_          | `DataPowderAsset` | Identifies the specific type of powder required for the recipe. |
+| _Quantity In Kilograms_ | `int`             | The amount of the powder ingredient needed, measured in kilograms. |
+
+**Required Liquid Properties:**
+
+| Property            | Type              | Description |
+|---------------------|-------------------|-------------|
+| _Liquid Item_        | `DataLiquidAsset` | Specifies the type of liquid required for the recipe. |
+| _Volume In Litres_    | `int`             | The volume of liquid needed for the recipe, in liters. |
 
 ### ModRecipe
 
@@ -538,17 +553,3 @@ Blueprints are scripts that can be attached to items to provide craftable recipe
 | _Allowed Cooking Pots_  | `DataGearAsset[]`   | Specifies which cooking pots can be used with this recipe, adding an extra layer of requirements for crafting. |
 | _Required Powder_      | `PowderRequirement[]` | Lists the powdered ingredients needed, including their types and quantities required for the recipe. |
 | _Required Liquid_      | `LiquidRequirement[]` | Details the liquid ingredients necessary for the recipe, specifying the types and volumes needed. |
-
-**Required Powder Properties:**
-
-| Property              | Type              | Description |
-|-----------------------|-------------------|-------------|
-| _Powder Item_          | `DataPowderAsset` | Identifies the specific type of powder required for the recipe. |
-| _Quantity In Kilograms_ | `int`             | The amount of the powder ingredient needed, measured in kilograms. |
-
-**Required Liquid Properties:**
-
-| Property            | Type              | Description |
-|---------------------|-------------------|-------------|
-| _Liquid Item_        | `DataLiquidAsset` | Specifies the type of liquid required for the recipe. |
-| _Volume In Litres_    | `int`             | The volume of liquid needed for the recipe, in liters. |

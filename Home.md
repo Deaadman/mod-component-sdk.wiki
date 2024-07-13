@@ -15,7 +15,7 @@ Welcome to the ModComponent SDK Wiki! This official documentation hub is dedicat
 
 ### Reference Materials
 - [**API**](https://github.com/Deaadman/ModComponentSDK/wiki/API): Documentation of the various components, behaviours and blueprints.
-- [**Example Mod**](https://github.com/Deaadman/ExampleModSDK): An example mod that provides template items to understand practical implementations.
+- [**External Mod Support**](https://github.com/Deaadman/ModComponentSDK/wiki/External-Mod-Support): A list of external mods that are integrated with this SDK and how to use them with the SDK.
 
 ### Community and Support
 - [**FAQ Section**](https://github.com/Deaadman/ModComponentSDK/wiki/FAQ): Answers to commonly asked questions.

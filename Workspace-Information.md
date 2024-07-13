@@ -48,14 +48,9 @@ Similar to the Mod Manager, it contains three sections. Beginning with the top, 
 ### Validate Project
 This validate project option is critical for a new installation, or update of the SDK. It contains various Data Assets which will be used for creating your custom GEAR items.
 
-Once selected, the validation process first checks to see if you have any Data Assets missing in your Unity Project, if so it then forces you to generate them all. These Data Assets ranging from Vanilla to Modded items including GEAR items, sounds, scenes and more. However, before this process, the user is optionally asked on whether they want to install the [Example Mod]() or not, this is completely optional.
+Once selected, the validation process checks to see if you have any Data Assets missing in your Unity Project, if so it then forces you to generate them all. These Data Assets ranging from Vanilla to Modded items including GEAR items, sounds, scenes and more.
 
 ![](https://raw.githubusercontent.com/Deaadman/ModComponentSDK/release/ModComponent/Assets/Graphics/Wiki/WorkspaceSDKInformation/ProjectValidator.png)
-
-### Check for Updates
-Similar to the option previously, instead of installing things it updates things. As of right now it currently checks your installed SDK version across the latest version on this GitHub Repository. Same goes with the Example Mod, that is if you have it installed.
-
-![](https://raw.githubusercontent.com/Deaadman/ModComponentSDK/release/ModComponent/Assets/Graphics/Wiki/WorkspaceSDKInformation/UpdateChecker.png)
 
 ---
 
@@ -86,6 +81,7 @@ This asset here is the core of your mod, it's here where you define the various 
 | _Requires DLC_       | `bool`                | Indicates whether the Tales of The Far Territory (TFTFT) DLC is necessary for the mod's operations. |
 | _GEAR Prefabs_             | `GameObject[]`        | A list of GEAR item prefabs, introduced by this ModComponent. |
 | _Inventory, Crafting & Paperdoll Textures_             | `Texture2D[]`         | A collection of texture assets used for UI icons and other graphical representations related to the mod. |
+| _Item Rarities_             | `ModItemRarities`         | A reference to the ModItemRarities asset for **[Item Rarities](https://github.com/Deaadman/ItemRarities)** compatibility. |
 
 ![](https://raw.githubusercontent.com/Deaadman/ModComponentSDK/release/ModComponent/Assets/Graphics/Wiki/WorkspaceSDKInformation/ModDefinition.png)
 

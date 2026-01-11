@@ -5,7 +5,7 @@ Once the SDK is installed, you'll see another option pop up along Unity's toolba
 
 The options are shown as illustrated by the screenshot below.
 
-![](https://raw.githubusercontent.com/Deaadman/ModComponentSDK/release/ModComponent/Assets/Graphics/Wiki/WorkspaceSDKInformation/ModComponentSDKDropdownToolbar.png)
+<img alt="ModComponentSDKDropdownToolbar" src="https://github.com/user-attachments/assets/82428098-a1ec-43ef-a173-6214cdb157e4" />
 
 ---
 
@@ -19,7 +19,7 @@ The Mod Manager itself it split into three different sections, these include:
 
 Below is a preview of what the Mod Manager looks like within the Unity Editor.
 
-![](https://raw.githubusercontent.com/Deaadman/ModComponentSDK/release/ModComponent/Assets/Graphics/Wiki/WorkspaceSDKInformation/ModManager.png)
+<img alt="ModManager" src="https://github.com/user-attachments/assets/9b518de1-a6dd-4e14-8dcc-4bf1aa8896b7" />
 
 ---
 
@@ -30,15 +30,15 @@ Upon selecting this option, it opens a new wizard that prompts the user to enter
 
 The wizard menu is quite straightforward and easy to understand via the below image.
 
-![](https://raw.githubusercontent.com/Deaadman/ModComponentSDK/release/ModComponent/Assets/Graphics/Wiki/WorkspaceSDKInformation/ModDefinitionWizard.png)
+<img alt="ModDefinitionWizard" src="https://github.com/user-attachments/assets/3171d568-4ee2-45cf-8aa3-2c43153032ce" />
 
 ### Validate GEAR Prefab
 This option is quite a useful feature when quickly checking for any potential errors before loading into the game. It allows you to select any one of your GEAR prefabs, then check for anything which may error.
 
 Similar to the Mod Manager, it contains three sections. Beginning with the top, it allows you to select any one of your prefabs. The center displays the checks it's put through, then displays whether they were successful or not. Finally the bottom contains a button to actually validate the prefab as well as showing the results as a summary.
 
-![](https://raw.githubusercontent.com/Deaadman/ModComponentSDK/release/ModComponent/Assets/Graphics/Wiki/WorkspaceSDKInformation/ValidatePrefabBefore.png)
-![](https://raw.githubusercontent.com/Deaadman/ModComponentSDK/release/ModComponent/Assets/Graphics/Wiki/WorkspaceSDKInformation/ValidatePrefabAfter.png)
+<img alt="ValidatePrefabBefore" src="https://github.com/user-attachments/assets/f5076b23-16aa-489f-93d5-8a1004db0baa" />
+<img alt="ValidatePrefabAfter" src="https://github.com/user-attachments/assets/8bfc8142-634d-4893-9b37-671dbadd645c" />
 
 > [!Important]
 > While optional, validating GEAR prefabs is a recommended practice to save time and avoid issues.
@@ -50,7 +50,7 @@ This validate project option is critical for a new installation, or update of th
 
 Once selected, the validation process checks to see if you have any Data Assets missing in your Unity Project, if so it then forces you to generate them all. These Data Assets ranging from Vanilla to Modded items including GEAR items, sounds, scenes and more.
 
-![](https://raw.githubusercontent.com/Deaadman/ModComponentSDK/release/ModComponent/Assets/Graphics/Wiki/WorkspaceSDKInformation/ProjectValidator.png)
+<img alt="ProjectValidator" src="https://github.com/user-attachments/assets/b4d28f58-df94-4de3-b178-e896fa227c8b" />
 
 ---
 
@@ -59,7 +59,7 @@ The about option is simply there more for an option for various sources of infor
 
 You can see that the image below clearly shows what was described above.
 
-![](https://raw.githubusercontent.com/Deaadman/ModComponentSDK/release/ModComponent/Assets/Graphics/Wiki/WorkspaceSDKInformation/AboutSection.png)
+<img alt="AboutSection" src="https://github.com/user-attachments/assets/93c808ec-7655-4284-a5f5-25ad1ac1072f" />
 
 ---
 
@@ -67,7 +67,8 @@ You can see that the image below clearly shows what was described above.
 This section provides you with information regarding the different assets and what each field does. 
 
 > [!NOTE]
-> That all of the below assets will be found within your `Assets/_ModComponent/{YOUR MOD NAME HERE}` folder once you create a new mod through the [ModDefinition Wizard](https://github.com/Deaadman/ModComponentSDK/wiki/Workspace-Information#new-mod-definition).
+> That all of the below assets will be found within your `Assets/_ModComponent/{YOUR MOD NAME HERE}` folder once you create a new mod through the 
+<img alt="ModDefinitionWizard" src="https://github.com/user-attachments/assets/c1dae1dc-6c84-4c09-a40a-fe79be6bf131" />
 
 ### Mod Definition Assets
 This asset here is the core of your mod, it's here where you define the various properties of it - including which prefabs and textures are exported along with your mod.
@@ -83,7 +84,7 @@ This asset here is the core of your mod, it's here where you define the various 
 | _Inventory, Crafting & Paperdoll Textures_             | `Texture2D[]`         | A collection of texture assets used for UI icons and other graphical representations related to the mod. |
 | _Item Rarities_             | `ModItemRarities`         | A reference to the [ModItemRarities](https://github.com/Deaadman/ModComponentSDK/wiki/External-Mod-Support#mod-item-rarity) asset for [Item Rarities](https://github.com/Deaadman/ItemRarities) compatibility. |
 
-![](https://raw.githubusercontent.com/Deaadman/ModComponentSDK/release/ModComponent/Assets/Graphics/Wiki/WorkspaceSDKInformation/ModDefinition.png)
+<img width="517" height="386" alt="ModDefinition" src="https://github.com/user-attachments/assets/e5fa692d-87d1-4f7d-a95d-db3126555277" />
 
 ### Mod Gear Spawns Assets
 In this asset, you can define different spawn locations for any of your gear prefabs you have created. While it may look confusing for anyone new to Unity, it'll be easy to get the hang off.
@@ -104,7 +105,7 @@ In this asset, you can define different spawn locations for any of your gear pre
 | `Loot Table Spawns`     | _Item Name_                | `DataGearAsset`           | Designates the item to be included in the loot table, expanding loot options. |
 |                      | _Weight_                  | `int`                     | Influences how frequently the item is selected from the loot table, balancing item rarity and availability. |
 
-![](https://raw.githubusercontent.com/Deaadman/ModComponentSDK/release/ModComponent/Assets/Graphics/Wiki/WorkspaceSDKInformation/GearSpawns.png)
+<img alt="GearSpawns" src="https://github.com/user-attachments/assets/80322647-7982-4b1e-804b-900a6f64cf5d" />
 
 ### Mod Localization Assets
 This asset is where you define your localization keys for anything, whether it's components, behaviours or blueprints - you can translate to any of the available languages below.
@@ -133,7 +134,4 @@ This asset is where you define your localization keys for anything, whether it's
 |                     | _Polish_            | `string`              | Localization for the Polish language. |
 |                     | _Ukrainian_         | `string`              | Localization for the Ukrainian language. |
 
-![](https://raw.githubusercontent.com/Deaadman/ModComponentSDK/release/ModComponent/Assets/Graphics/Wiki/WorkspaceSDKInformation/Localizations.png)
-
-> [!NOTE]
-> This page will be further expanded, next to include each Data Asset.
+<img width="515" height="767" alt="Localizations" src="https://github.com/user-attachments/assets/8c8e5ac2-cfc4-4dc4-9f80-6eea41b31a6b" />

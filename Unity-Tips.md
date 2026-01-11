@@ -3,7 +3,7 @@ Here in this Unity Tips page, it will cover some basics with Unity primarily foc
 ## Entry-Level Tips
 Below are some basic tips about how to access the documentation from within your Unity Project. These are considered 'entry-level' as it's basic Unity knowledge.
 
-### Accessing Internal Documentation
+### Internal Documentation
 In Unity's built-in [Scripting API](https://docs.unity3d.com/ScriptReference/index.html), it includes these things called a [PropertyAttribute](https://docs.unity3d.com/ScriptReference/PropertyAttribute.html). While it's not necessary to know how to use them, it's necessary to know what they do. The specific attribute which we will be taking advantage of is the [TooltipAttribute](https://docs.unity3d.com/ScriptReference/TooltipAttribute.html). For each MonoBehaviour ([Components](https://github.com/Deaadman/ModComponentSDK/wiki/API#components), [Behaviours](https://github.com/Deaadman/ModComponentSDK/wiki/API#behaviours) and [Blueprints](https://github.com/Deaadman/ModComponentSDK/wiki/API#blueprints)) or ScriptableObject ([ModDefinition](https://github.com/Deaadman/ModComponentSDK/wiki/Workspace-Information#mod-definition-assets), [ModLocalization](https://github.com/Deaadman/ModComponentSDK/wiki/Workspace-Information#mod-localization-assets), [ModGearSpawns](https://github.com/Deaadman/ModComponentSDK/wiki/Workspace-Information#mod-gear-spawns-assets), etc), they will have tooltips already applied to them.
 
 - To access these tooltips, begin by either selecting a generated SDK ScriptableObject or attaching a MonoBehaviour to a GameObject.
@@ -11,9 +11,9 @@ In Unity's built-in [Scripting API](https://docs.unity3d.com/ScriptReference/ind
 
 As you can see in the screenshot below, the user is hovering over the `Inventory Category` field. This then prompts the user with a brief explanation on what its purpose is.
 
-![](https://raw.githubusercontent.com/Deaadman/ModComponentSDK/release/ModComponent/Assets/Graphics/Wiki/UnityTips/Tooltips.png)
+<img alt="Tooltips" src="https://github.com/user-attachments/assets/dca2289a-2700-413d-abe7-af8f82295f09" />
 
-### Accessing External Documentation
+### External Documentation
 Unity also provides an easy built-in way for developers to link specific documentation pages hosted elsewhere for users to easily navigate to. This attribute is known as the [HelpURLAttribute](https://docs.unity3d.com/ScriptReference/HelpURLAttribute.html), and like before, you don't need to know how to use them - only about what they do. Just like the tip above, this feature is available on both MonoBehaviours and ScriptableObjects.
 
 - To take advantage of this attribute, begin by either selecting a generated SDK ScriptableObject or attaching a MonoBehaviour to a GameObject.
@@ -21,7 +21,7 @@ Unity also provides an easy built-in way for developers to link specific documen
 
 As you can see in the screenshot below, when the user hovers over the question mark icon for the [ModGenericComponent](https://github.com/Deaadman/ModComponentSDK/wiki/API#modgenericcomponent) MonoBehaviour - it prompts them that it'll open an external documentation page in the users default browser.
 
-![](https://raw.githubusercontent.com/Deaadman/ModComponentSDK/release/ModComponent/Assets/Graphics/Wiki/UnityTips/QuestionMarkIcon.png)
+<img alt="QuestionMarkIcon" src="https://github.com/user-attachments/assets/1ed1793c-e118-4f0a-ba5f-15768f58f865" />
 
 > [!NOTE]
 > Other tips such has intermediate and advanced will be added _if_ necessary.

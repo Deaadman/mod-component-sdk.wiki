@@ -23,6 +23,3 @@ Welcome to the ModComponent SDK Wiki! This official documentation hub is dedicat
 - [**Contributions**](https://github.com/Deaadman/ModComponentSDK/wiki/Contributions): Anything relating to contributing to various parts of the SDK.
 - [**Discord**](https://discord.gg/2mnXAZfGXQ): Engage with the entire long dark modding community.
 - [**Changelog**](https://github.com/Deaadman/ModComponentSDK/releases): Updates regarding features, improvements or bug fixes.
-
-> [!NOTE]
-> Please be aware that much of this documentation is still **Under Construction**. So please be patient as pages and information are ironed out for simplicity, and readability.

@@ -21,8 +21,8 @@ By following the steps below, it'll ensure you have the correct Unity Editor ver
    - From there, download the Unity Hub program and run through it's installation setup.
 
 2. **Specific Unity Editor Version**:
-   - Once the [Unity Hub](https://unity.com/download) has been installed, we need to install a specific version of the Unity Editor. In our case it's `2021.3.16f1`.
-   - To download and install the correct version automatically, copy and paste this link: `unityhub://2021.3.16f1/40eb3a945986` into your default browser.
+   - Once the [Unity Hub](https://unity.com/download) has been installed, we need to install a specific version of the Unity Editor. In our case it's `6000.0.60f1`.
+   - To download and install the correct version automatically, copy and paste this link: `unityhub://6000.0.60f1/61dfb374e36f` into your default browser.
    - In doing so, it'll prompt you to open with the [Unity Hub](https://unity.com/download) if installed on your device. Allow it to.
    - From there it will automatically download and install it for you!
 
@@ -34,7 +34,7 @@ With the correct Unity version installed, and Unity Hub installed - we can proce
    - Then, in the top right will be a bright blue `New Project` button, select that.
 
 2. **Defining & Finalising the Project**:
-   - At the top there will be an `Editor Version:` drop down menu, select the version `2021.3.16f1`.
+   - At the top there will be an `Editor Version:` drop down menu, select the version `6000.0.60f1`.
    - For the projects template in the center of the window, select the `3D (Core)` template.
    - Then, on the project details panel on the right. Choose your preferred `Project Name` and `Project Location`.
    - Finally, select the bright blue `Create Project` button in the bottom right.
